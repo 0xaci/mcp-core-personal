@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+# Keep downloads (installer + latest.json) as direct endpoints, not indexed
+# pages. The desktop app still fetches latest.json directly; robots.txt does
+# not affect that.
+Disallow: /downloads/
+Disallow: /data/
+Disallow: /download.php
+Disallow: /rate.php
+
+Sitemap: https://mcpcorestudio.com/sitemap.xml

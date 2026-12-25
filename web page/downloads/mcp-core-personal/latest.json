@@ -1,0 +1,12 @@
+{
+  "product": "mcp-core-personal",
+  "latest_version": "2.1.1",
+  "release_date": "2026-08-25",
+  "channel": "stable",
+  "download_url": "https://mcpcorestudio.com/downloads/mcp-core-personal/MCP-CORE-Personal-Setup-2.1.1.exe",
+  "release_notes_url": "https://mcpcorestudio.com/changelog.php#v2-1-1",
+  "minimum_supported_version": "1.8.1",
+  "force_update": false,
+  "sha256": "92f4b47b8189d1f5d24f3e4c9a1bb3413631cf430866e3b9242b97aac08f1917",
+  "file_size": "24.8 MB"
+}

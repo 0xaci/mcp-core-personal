@@ -1,0 +1,4 @@
+# Dashboard web varliklari her platformda LF kalir: dashboard.py bunlari
+# import sirasinda tek DASHBOARD_HTML metnine birlestirir; satir sonu
+# degisimi icerik/sozlesme testlerinde sapmaya yol acmasin.
+mcpcore/web/** text eol=lf

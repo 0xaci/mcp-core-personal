@@ -1,0 +1,5 @@
+bin/
+obj/
+*.user
+# Build sirasinda gomme icin kopyalanan backend (build_exe.ps1 uretir).
+mcp-core-backend.exe

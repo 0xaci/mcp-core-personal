@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mcpcorestudio.com/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mcpcorestudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mcpcorestudio.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mcpcorestudio.com/"/>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mcpcorestudio.com/docs.php</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mcpcorestudio.com/docs.php"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mcpcorestudio.com/docs.php?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mcpcorestudio.com/docs.php"/>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mcpcorestudio.com/changelog.php</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mcpcorestudio.com/changelog.php"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mcpcorestudio.com/changelog.php?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mcpcorestudio.com/changelog.php"/>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mcpcorestudio.com/privacy.php</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mcpcorestudio.com/privacy.php"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mcpcorestudio.com/privacy.php?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mcpcorestudio.com/privacy.php"/>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

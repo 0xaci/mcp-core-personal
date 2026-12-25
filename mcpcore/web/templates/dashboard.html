@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="__MCPCORE_LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP-CORE Personal</title>
+<script>window.__LANG__="__MCPCORE_LANG__";window.__APP_VERSION__="__MCPCORE_VERSION__";window.__I18N__=__MCPCORE_I18N_JSON__;</script>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="__APP_ICON_32__">
+<link rel="icon" type="image/png" sizes="256x256" href="__APP_ICON_256__">
+<link rel="apple-touch-icon" href="__APP_ICON_256__">
+<meta name="theme-color" content="#6d5dfc">
+<style>
+__MCPCORE_INLINE_CSS__
+</style>
+</head>
+<body>
+<nav class="mainnav" aria-label="Ana menü">
+  <div class="logo"><div class="ic" data-icon="cube"></div>
+    <div><b>MCP-CORE</b><span>Personal Control Center</span></div></div>
+  <div class="nav-quick" onclick="go('search')"><span class="nav-icon" data-icon="search"></span><span class="nav-quick-text">MCP veya tool ara</span><span class="nav-quick-kbd">Ctrl K</span></div>
+  <div class="nav-scroll">
+    <div class="nav-section">
+      <div class="nav-title">Başlangıç</div>
+      <a data-p="home" class="active" onclick="go('home')"><span class="nav-icon" data-icon="home"></span><span class="nav-label">Kontrol Paneli</span></a>
+      <a data-p="firstRun" onclick="go('firstRun')"><span class="nav-icon" data-icon="spark"></span><span class="nav-label">İlk Kurulum</span></a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-title">MCP</div>
+      <a data-p="search" onclick="go('search')"><span class="nav-icon" data-icon="search"></span><span class="nav-label">MCP Kataloğu</span></a>
+      <a data-p="installed" onclick="go('installed')"><span class="nav-icon" data-icon="cube"></span><span class="nav-label">Kurulu MCP'ler</span></a>
+      <a data-p="powerBoost" onclick="go('powerBoost')"><span class="nav-icon" data-icon="spark"></span><span class="nav-label">Power-Boost</span></a>
+      <a data-p="calls" onclick="go('calls')"><span class="nav-icon" data-icon="chart"></span><span class="nav-label">Tool Çağrıları</span></a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-title">Bağlantı</div>
+      <a data-p="gateway" onclick="go('gateway')"><span class="nav-icon" data-icon="globe"></span><span class="nav-label">Gateway</span></a>
+      <a data-p="clients" onclick="go('clients')"><span class="nav-icon" data-icon="link"></span><span class="nav-label">AI Uygulamaları</span></a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-title">Sistem</div>
+      <a data-p="settings" onclick="go('settings')"><span class="nav-icon" data-icon="settings"></span><span class="nav-label">Runtime ve Ayarlar</span></a>
+      <a data-p="backup" onclick="go('backup')"><span class="nav-icon" data-icon="archive"></span><span class="nav-label">Yedekler</span></a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-title">Bilgi</div>
+      <a data-p="diagnostics" onclick="go('diagnostics')"><span class="nav-icon" data-icon="pulse"></span><span class="nav-label">Tanılama</span></a>
+      <a data-p="about" onclick="go('about')"><span class="nav-icon" data-icon="info"></span><span class="nav-label">Hakkında</span></a>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="foot-top"><span class="foot-dot gws">●</span><span id="footstat">Gateway hazır</span></div>
+    <div id="footurl" class="mono"></div>
+    <div class="foot-bottom"><span>Yerel</span><span id="footver">v__MCPCORE_VERSION__</span></div>
+  </div>
+  <a class="nav-quit" onclick="appQuit()"><span class="nav-icon" data-icon="power"></span><span class="nav-label">Uygulamadan Çık</span></a>
+</nav>
+<main id="main"></main>
+
+<div id="drawer-backdrop" onclick="drawer(false)"></div>
+<div id="drawer"></div>
+<div id="busy-overlay"><div class="busy-box">
+  <div id="busy-msg">İşlem sürüyor…</div>
+  <div class="busy-bar"></div>
+  <div id="busy-note">Lütfen bekleyin.</div>
+</div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+__MCPCORE_INLINE_JS__
+</script>
+</body>
+</html>

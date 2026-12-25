@@ -1,0 +1,1064 @@
+{
+  "version": 1,
+  "comment": "MCP-CORE Personal — Onerilenler katalogu. Piyasadaki yaygin ve guvenilir, ucretsiz kurulabilen MCP'ler. trust: verified = resmi saglayici, community = populer topluluk paketi.",
+  "entries": [
+    {
+      "id": "filesystem-resmi",
+      "name": "Filesystem (resmi)",
+      "description": "Dosya okuma/yazma/arama. Resmi referans server; erisim verdiginiz klasorlerle sinirlanir.",
+      "version": "2025.0.0",
+      "trust": "verified",
+      "categories": [
+        "dosya"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@modelcontextprotocol/server-filesystem",
+        "config_fields": [
+          {
+            "key": "dir",
+            "kind": "arg_positional",
+            "label": "Erisilebilecek Dizin",
+            "description": "MCP'nin okuyup yazabilecegi klasor.",
+            "required": true,
+            "placeholder": "C:/Users/ben/Belgeler",
+            "validate": "dir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "desktop-commander",
+      "name": "Desktop Commander (terminal + dosya + office)",
+      "description": "Terminal komutlari calistirma, surec yonetimi ve dosya islemleri; PDF/DOCX/XLSX okuma-duzenleme. Arsivlenmis Windows CLI ve Newman araclarinin yerine bakimli ve genis kapsamli secenek.",
+      "version": "0.2.47",
+      "trust": "community",
+      "categories": [
+        "terminal",
+        "dosya",
+        "office"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@wonderwhy-er/desktop-commander"
+      }
+    },
+    {
+      "id": "fetch-resmi",
+      "name": "Fetch (resmi)",
+      "description": "Web sayfasi indirme ve LLM icin markdown'a cevirme. Resmi referans server.",
+      "version": "2025.0.0",
+      "trust": "verified",
+      "categories": [
+        "web"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "mcp-server-fetch"
+      }
+    },
+    {
+      "id": "memory-resmi",
+      "name": "Memory (resmi)",
+      "description": "Bilgi grafigi tabanli kalici hafiza. Resmi referans server.",
+      "version": "2025.0.0",
+      "trust": "verified",
+      "categories": [
+        "hafiza"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@modelcontextprotocol/server-memory"
+      }
+    },
+    {
+      "id": "basic-memory",
+      "name": "Basic Memory",
+      "description": "Markdown dosyalarinda yerel, insan-okur kalici hafiza/not sistemi.",
+      "version": "0.13.0",
+      "trust": "community",
+      "categories": [
+        "hafiza",
+        "not"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "basic-memory",
+        "args": [
+          "mcp"
+        ]
+      }
+    },
+    {
+      "id": "markitdown",
+      "name": "MarkItDown (Microsoft)",
+      "description": "Word, Excel, PowerPoint, PDF ve daha fazlasini markdown'a cevirir. Microsoft resmi paketi.",
+      "version": "0.1.0",
+      "trust": "verified",
+      "categories": [
+        "office",
+        "markdown"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "markitdown-mcp"
+      }
+    },
+    {
+      "id": "libreoffice-suite",
+      "name": "LibreOffice Belgeleri (Writer + Calc + Impress)",
+      "description": "DOCX/ODT, XLSX/ODS ve PPTX/ODP belgelerini tek MCP ile okur, olusturur ve duzenler. Hedefli metin, hucre/formul, slayt, disari aktarma ve Office/OpenDocument format donusumu sunar.",
+      "version": "0.1.2",
+      "trust": "community",
+      "categories": [
+        "office"
+      ],
+      "requirements": [
+        "Node.js 20+",
+        "Tam format destegi, disari aktarma ve donusum icin LibreOffice kurulu olmali",
+        "Erken surum; kritik belgelerde yedekli kullanin"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@passerbyflutter/libreoffice-mcp-tools@0.1.2",
+        "config_fields": [
+          {
+            "key": "SOFFICE_PATH",
+            "kind": "env",
+            "label": "LibreOffice soffice Yolu",
+            "description": "Otomatik bulunamazsa soffice calistirilabilir dosyasinin tam yolu.",
+            "required": false,
+            "placeholder": "C:/Program Files/LibreOffice/program/soffice.exe"
+          }
+        ],
+        "runtime_requirements": {
+          "node": {
+            "specifier": ">=20",
+            "required": true
+          }
+        },
+        "system_requirements": [
+          {
+            "type": "executable",
+            "id": "soffice",
+            "commands": [
+              "soffice",
+              "soffice.exe"
+            ],
+            "required": false,
+            "message": "LibreOffice (soffice) bulunamadi; tam belge donusumu icin kurun."
+          }
+        ]
+      }
+    },
+    {
+      "id": "outlook-yerel",
+      "name": "Outlook (yerel masaustu)",
+      "description": "Bilgisayarda KURULU Outlook'a baglanir (COM; bulut/OAuth yok): mail listeleme, tam govde okuma, gonderme, yanit, arama, klasor tasima, ekler + takvim ve gorevler (29 arac).",
+      "version": "0.3.0",
+      "trust": "community",
+      "categories": [
+        "office",
+        "eposta"
+      ],
+      "requirements": [
+        "Klasik Outlook (OUTLOOK.EXE) kurulu ve ACIK olmali",
+        "Python 3.12+",
+        "Ilk erisimde Outlook'un izin penceresini onaylayin"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "outlook-desktop-mcp",
+        "runtime_requirements": {
+          "python": {
+            "specifier": ">=3.12",
+            "required": true
+          }
+        },
+        "platform_requirements": {
+          "os": [
+            "win32"
+          ]
+        },
+        "system_requirements": [
+          {
+            "type": "executable",
+            "id": "outlook",
+            "commands": [
+              "OUTLOOK.EXE",
+              "outlook.exe"
+            ],
+            "required": false,
+            "message": "Klasik Outlook (OUTLOOK.EXE) kurulu ve acik olmali."
+          }
+        ]
+      }
+    },
+    {
+      "id": "outlook-graph",
+      "name": "Outlook (Microsoft 365)",
+      "description": "Outlook e-posta/takvim erisimi (Microsoft Graph, cihaz girisiyle). Yerel Outlook icin 'Outlook (yerel masaustu)' girdisini tercih edin.",
+      "version": "1.0.0",
+      "trust": "community",
+      "categories": [
+        "office",
+        "eposta"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "outlook-mcp",
+        "config_fields": [
+          {
+            "key": "MS_CLIENT_ID",
+            "kind": "env",
+            "label": "Azure App Client ID",
+            "description": "Entra ID'de kayitli uygulama kimligi (Graph izinli).",
+            "required": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "chrome-devtools",
+      "name": "Chrome DevTools (Google resmi)",
+      "description": "Chrome'u baslatip kontrol etme, sayfa inceleme, performans/ag analizi, ekran goruntusu.",
+      "version": "0.4.0",
+      "trust": "verified",
+      "categories": [
+        "tarayici",
+        "gelistirme"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "chrome-devtools-mcp@latest",
+        "runtime_requirements": {
+          "node": {
+            "specifier": ">=20",
+            "required": true
+          }
+        },
+        "system_requirements": [
+          {
+            "type": "executable",
+            "id": "chrome",
+            "commands": [
+              "chrome",
+              "chrome.exe",
+              "msedge",
+              "msedge.exe"
+            ],
+            "required": false,
+            "message": "Chrome veya Edge kurulu olmali."
+          }
+        ]
+      }
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright (Microsoft resmi)",
+      "description": "Tarayici otomasyonu: sayfa gezinme, form doldurma, test ve kazima.",
+      "version": "0.0.40",
+      "trust": "verified",
+      "categories": [
+        "tarayici",
+        "test"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@playwright/mcp@latest",
+        "runtime_requirements": {
+          "node": {
+            "specifier": ">=18",
+            "required": true
+          }
+        },
+        "postinstall": [
+          {
+            "command": [
+              "npx",
+              "playwright",
+              "install",
+              "chromium"
+            ],
+            "timeout": 600,
+            "optional": true,
+            "description": "Playwright Chromium tarayicisini kur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "postman",
+      "name": "Postman (resmi)",
+      "description": "Postman koleksiyonlari, ortamlar ve API testleri (Postman API anahtariyla).",
+      "version": "2.9.1",
+      "trust": "verified",
+      "categories": [
+        "api-test"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@postman/postman-mcp-server",
+        "config_fields": [
+          {
+            "key": "POSTMAN_API_KEY",
+            "kind": "env",
+            "label": "Postman API Key",
+            "description": "postman.com > Settings > API Keys.",
+            "required": true,
+            "secret": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "git-resmi",
+      "name": "Git (resmi)",
+      "description": "Yerel git depolari: status, diff, commit, log, branch islemleri.",
+      "version": "2025.0.0",
+      "trust": "verified",
+      "categories": [
+        "gelistirme"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "mcp-server-git"
+      }
+    },
+    {
+      "id": "github-resmi",
+      "name": "GitHub (resmi, uzak)",
+      "description": "Repo, issue, PR, actions yonetimi. GitHub'in resmi uzak MCP'si; kurulum gerektirmez.",
+      "version": "1.0.0",
+      "trust": "verified",
+      "categories": [
+        "gelistirme"
+      ],
+      "install": {
+        "type": "http",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "config_fields": [
+          {
+            "key": "Authorization",
+            "kind": "env",
+            "label": "GitHub Token (Bearer ...)",
+            "description": "\"Bearer ghp_...\" bicininde Personal Access Token.",
+            "required": true,
+            "secret": true,
+            "placeholder": "Bearer ghp_...",
+            "validate": "bearer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (resmi uzak MCP)",
+      "description": "GitLab projeleri, merge request, issue ve pipeline yonetimi. GitLab'in resmi uzak MCP sunucusuna OAuth ile baglanir; GitLab.com ve Self-Managed desteklidir.",
+      "version": "1.0.0",
+      "trust": "verified",
+      "categories": [
+        "gelistirme"
+      ],
+      "requirements": [
+        "Node.js 20+",
+        "GitLab Premium veya Ultimate",
+        "GitLab MCP Beta ozelligi etkin olmali",
+        "Ilk baglantida tarayicida OAuth onayi"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "mcp-remote@latest",
+        "config_fields": [
+          {
+            "key": "gitlab_mcp_url",
+            "kind": "arg_positional",
+            "label": "GitLab MCP URL",
+            "required": true,
+            "default": "https://gitlab.com/api/v4/mcp",
+            "placeholder": "https://gitlab.example.com/api/v4/mcp",
+            "description": "GitLab.com icin varsayilani kullanin. Self-Managed icin kendi HTTPS adresinizin sonuna /api/v4/mcp ekleyin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "description": "kubectl tabanli kume yonetimi: pod, deployment, log, apply. Mevcut kubeconfig'i kullanir.",
+      "version": "2.9.0",
+      "trust": "community",
+      "categories": [
+        "devops"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "mcp-server-kubernetes",
+        "runtime_requirements": {
+          "node": {
+            "specifier": ">=18",
+            "required": true
+          }
+        },
+        "system_requirements": [
+          {
+            "type": "executable",
+            "id": "kubectl",
+            "commands": [
+              "kubectl",
+              "kubectl.exe"
+            ],
+            "required": false,
+            "message": "kubectl bulunamadi; Kubernetes erisimi icin kurun."
+          }
+        ],
+        "config_fields": [
+          {
+            "key": "KUBECONFIG",
+            "kind": "env",
+            "label": "Kubeconfig Yolu",
+            "description": "Varsayilan disinda bir kubeconfig kullaniyorsaniz tam yolu.",
+            "required": false,
+            "placeholder": "C:/Users/ben/.kube/config",
+            "validate": "path"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssh",
+      "name": "SSH",
+      "description": "Uzak sunucularda SSH ile komut calistirma. Tek kurulumda birden cok sunucu tanimlanabilir; AI araclari sunucuyu adiyla secer.",
+      "version": "1.0.0",
+      "trust": "community",
+      "categories": [
+        "devops"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@fangjunjie/ssh-mcp-server",
+        "config_fields": [
+          {
+            "key": "ssh",
+            "kind": "arg_named",
+            "flag": "--ssh",
+            "label": "Sunucular",
+            "required": true,
+            "multi": true,
+            "placeholder": "name=web1,host=10.0.0.5,port=22,user=root,password=gizli",
+            "description": "Satir basina BIR sunucu: name=AD,host=IP,port=22,user=KULLANICI,password=PAROLA. Parola yerine anahtar dosyasi icin password yerine privateKey=C:/yol/id_rsa yazin. 'name' AI'in sunucuyu sectigi addir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "azure",
+      "name": "Azure (Microsoft resmi)",
+      "description": "Azure kaynaklari: storage, cosmos, app config ve daha fazlasi (az login oturumunu kullanir).",
+      "version": "2.0.3",
+      "trust": "verified",
+      "categories": [
+        "devops",
+        "bulut"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@azure/mcp@2.0.3",
+        "args": [
+          "server",
+          "start"
+        ]
+      }
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch (Elastic resmi)",
+      "description": "Elasticsearch indekslerinde arama, sorgu ve inceleme. Kullanimdan kaldirilan npm paketi yerine Elastic'in resmi Docker imajini kullanir.",
+      "version": "0.4.6",
+      "trust": "verified",
+      "categories": [
+        "veri"
+      ],
+      "requirements": [
+        "Docker Desktop kurulu ve calisir durumda olmali"
+      ],
+      "install": {
+        "type": "docker",
+        "package": "docker.elastic.co/mcp/elasticsearch",
+        "args": [
+          "stdio"
+        ],
+        "config_fields": [
+          {
+            "key": "ES_URL",
+            "kind": "env",
+            "label": "Elasticsearch URL",
+            "required": true,
+            "placeholder": "https://localhost:9200",
+            "validate": "url"
+          },
+          {
+            "key": "ES_API_KEY",
+            "kind": "env",
+            "label": "API Key",
+            "required": false,
+            "secret": true
+          }
+        ],
+        "runtime_requirements": {
+          "docker": {
+            "required": true
+          }
+        }
+      }
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins",
+      "description": "Jenkins job/build yonetimi: tetikleme, durum, loglar.",
+      "version": "0.1.0",
+      "trust": "community",
+      "categories": [
+        "devops"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "mcp-jenkins",
+        "config_fields": [
+          {
+            "key": "jenkins_url",
+            "kind": "arg_named",
+            "flag": "--jenkins-url",
+            "label": "Jenkins URL",
+            "required": true,
+            "placeholder": "https://jenkins.sirket.com"
+          },
+          {
+            "key": "jenkins_username",
+            "kind": "arg_named",
+            "flag": "--jenkins-username",
+            "label": "Kullanici",
+            "required": true
+          },
+          {
+            "key": "jenkins_password",
+            "kind": "arg_named",
+            "flag": "--jenkins-password",
+            "label": "API Token / Parola",
+            "required": true,
+            "secret": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "jira-atlassian",
+      "name": "Jira & Confluence Cloud (Atlassian resmi)",
+      "description": "Jira, Confluence ve Compass verilerine Atlassian'in resmi Rovo MCP sunucusu uzerinden OAuth ile erisir.",
+      "version": "1.0.0",
+      "trust": "verified",
+      "categories": [
+        "is-yonetimi"
+      ],
+      "requirements": [
+        "Atlassian Cloud sitesi",
+        "Ilk baglantida tarayicida OAuth onayi"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "mcp-remote@latest",
+        "args": [
+          "https://mcp.atlassian.com/v1/mcp/authv2"
+        ]
+      }
+    },
+    {
+      "id": "jira-atlassian-server",
+      "name": "Jira & Confluence Server/Data Center",
+      "description": "Jira ve Confluence Server/Data Center kurulumlari icin topluluk sunucusu. Atlassian Cloud kullaniyorsaniz resmi Rovo MCP kaydini tercih edin.",
+      "version": "0.21.1",
+      "trust": "community",
+      "categories": [
+        "is-yonetimi"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "mcp-atlassian",
+        "config_fields": [
+          {
+            "key": "JIRA_URL",
+            "kind": "env",
+            "label": "Jira URL",
+            "required": true,
+            "placeholder": "https://jira.sirket.local"
+          },
+          {
+            "key": "JIRA_PERSONAL_TOKEN",
+            "kind": "env",
+            "label": "Jira Personal Access Token",
+            "required": true,
+            "secret": true,
+            "description": "Jira Server/Data Center kullanici profilinden uretilen PAT."
+          },
+          {
+            "key": "CONFLUENCE_URL",
+            "kind": "env",
+            "label": "Confluence URL",
+            "required": false,
+            "placeholder": "https://confluence.sirket.local"
+          },
+          {
+            "key": "CONFLUENCE_PERSONAL_TOKEN",
+            "kind": "env",
+            "label": "Confluence Personal Access Token",
+            "required": false,
+            "secret": true,
+            "description": "Confluence kullanilacaksa URL ile birlikte doldurun."
+          }
+        ]
+      }
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl (resmi)",
+      "description": "Web kazima ve tarama: JS render, derin tarama, yapilandirilmis veri cikarimi (ucretsiz katmani var).",
+      "version": "1.7.0",
+      "trust": "verified",
+      "categories": [
+        "web"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "firecrawl-mcp",
+        "config_fields": [
+          {
+            "key": "FIRECRAWL_API_KEY",
+            "kind": "env",
+            "label": "Firecrawl API Key",
+            "required": true,
+            "secret": true,
+            "description": "firecrawl.dev'den ucretsiz alinir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "exa",
+      "name": "Exa Search (resmi)",
+      "description": "AI odakli web arama ve arastirma (ucretsiz katmani var).",
+      "version": "2.0.0",
+      "trust": "verified",
+      "categories": [
+        "web",
+        "arama"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "exa-mcp-server",
+        "config_fields": [
+          {
+            "key": "EXA_API_KEY",
+            "kind": "env",
+            "label": "Exa API Key",
+            "required": true,
+            "secret": true,
+            "description": "dashboard.exa.ai'den ucretsiz alinir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily Search (resmi)",
+      "description": "Gercek zamanli web arama, icerik cikarma ve tarama. Tavily'nin resmi uretim-hazir MCP sunucusu; ucretsiz katman var.",
+      "version": "0.2.20",
+      "trust": "verified",
+      "categories": [
+        "web",
+        "arama"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "tavily-mcp@latest",
+        "config_fields": [
+          {
+            "key": "TAVILY_API_KEY",
+            "kind": "env",
+            "label": "Tavily API Key",
+            "required": true,
+            "secret": true,
+            "description": "app.tavily.com'dan ucretsiz alinir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo Arama (anahtarsiz)",
+      "description": "API anahtari gerektirmeyen ucretsiz web arama + sayfa icerigi alma.",
+      "version": "0.1.0",
+      "trust": "community",
+      "categories": [
+        "web",
+        "arama"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "duckduckgo-mcp-server"
+      }
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "description": "SQLite veritabaninda sorgu, sema inceleme ve CRUD. (Eski resmi referans server arsivlendi ve yamasiz SQL injection acigi tasiyor; bu bakimli muadil onun yerini alir.)",
+      "version": "1.0.0",
+      "trust": "community",
+      "categories": [
+        "veri"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "mcp-sqlite",
+        "config_fields": [
+          {
+            "key": "db",
+            "kind": "arg_positional",
+            "label": "Veritabani Dosyasi",
+            "required": true,
+            "placeholder": "C:/veri/uygulama.db",
+            "validate": "db_path"
+          }
+        ]
+      }
+    },
+    {
+      "id": "windows-control",
+      "name": "Windows-MCP (UI Automation + bilgisayar kontrolu)",
+      "description": "Windows uygulamalarini erisilebilirlik agaci ve yerel UI Automation ile hizli ve isabetli kontrol eder; pencere, uygulama, fare, klavye, ekran durumu, dosya ve PowerShell araclari sunar. Piksel/OCR tabanli araclara gore birincil secenektir.",
+      "version": "0.8.2",
+      "trust": "community",
+      "categories": [
+        "windows",
+        "otomasyon",
+        "terminal"
+      ],
+      "requirements": [
+        "Windows 7-11",
+        "Python 3.13+",
+        "Ingilizce Windows arayuzu onerilir"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "windows-mcp",
+        "args": [
+          "serve"
+        ],
+        "runtime_requirements": {
+          "python": {
+            "specifier": ">=3.13",
+            "required": true
+          }
+        },
+        "platform_requirements": {
+          "os": [
+            "win32"
+          ]
+        }
+      }
+    },
+    {
+      "id": "computer-control-ocr",
+      "name": "Bilgisayar Kontrol + OCR",
+      "description": "Windows-MCP'nin erisilebilirlik agacinda goremedigi ozel cizimli veya GPU tabanli arayuzler icin gorsel/OCR geri-donus secenegi. Fare, klavye, ekran goruntusu ve metin tespitini birlikte sunar.",
+      "version": "0.3.13",
+      "trust": "community",
+      "categories": [
+        "windows",
+        "otomasyon"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "computer-control-mcp"
+      }
+    },
+    {
+      "id": "teams",
+      "name": "Microsoft Teams",
+      "description": "Teams mesajlasma, kanal/sohbet okuma-yazma, arama ve kullanici yonetimi (Microsoft Graph). Ilk kullanimda 'authenticate' tool'u ile cihaz girisi yapilir.",
+      "version": "1.0.0",
+      "trust": "community",
+      "categories": [
+        "office",
+        "iletisim"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@floriscornel/teams-mcp"
+      }
+    },
+    {
+      "id": "word-microsoft-resmi",
+      "name": "Microsoft Word (resmi Work IQ)",
+      "description": "Microsoft'un resmi uzak Word MCP sunucusu. OneDrive'daki Word belgelerini okur ve anlar, yeni belge olusturur, yorum ekler ve yorumlara yanit verir.",
+      "version": "1.0.0-preview",
+      "trust": "verified",
+      "categories": [
+        "office"
+      ],
+      "requirements": [
+        "Onizleme surumu",
+        "Microsoft 365 Copilot lisansi",
+        "Agent 365 yonetici onayi ve Word MCP izni",
+        "Ilk baglantida Microsoft OAuth girisi"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "mcp-remote@latest",
+        "config_fields": [
+          {
+            "key": "word_mcp_url",
+            "kind": "arg_positional",
+            "label": "Microsoft Word MCP URL",
+            "required": true,
+            "placeholder": "https://agent365.svc.cloud.microsoft/agents/tenants/TENANT_ID/servers/mcp_WordServer",
+            "description": "TENANT_ID bolumunu Microsoft Entra tenant kimliginizle degistirin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "powerpoint",
+      "name": "PowerPoint Belgeleri",
+      "description": "pptx olusturma, okuma ve duzenleme: slayt, metin, tablo, gorsel, sablon destegi (PowerPoint kurulumu gerekmez).",
+      "version": "1.0.0",
+      "trust": "community",
+      "categories": [
+        "office"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "office-powerpoint-mcp-server"
+      }
+    },
+    {
+      "id": "context7",
+      "name": "Context7 (Upstash resmi)",
+      "description": "Kod yazarken kutuphanelerin GUNCEL dokumantasyonunu ve dogru API kullanimini getirir. Gelistiriciler icin en populer MCP'lerden; anahtarsiz calisir.",
+      "version": "1.0.0",
+      "trust": "verified",
+      "categories": [
+        "gelistirme",
+        "dokumantasyon"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@upstash/context7-mcp"
+      }
+    },
+    {
+      "id": "brave-search",
+      "name": "Brave Search (resmi)",
+      "description": "Brave'in resmi arama MCP'si: web, haber, gorsel, video arama (ucretsiz API katmani var).",
+      "version": "2.0.0",
+      "trust": "verified",
+      "categories": [
+        "web",
+        "arama"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@brave/brave-search-mcp-server",
+        "config_fields": [
+          {
+            "key": "BRAVE_API_KEY",
+            "kind": "env",
+            "label": "Brave API Key",
+            "description": "api-dashboard.search.brave.com'dan ucretsiz alinir.",
+            "required": true,
+            "secret": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB (resmi)",
+      "description": "MongoDB resmi MCP'si: veritabani sorgulama, koleksiyon yonetimi, Atlas destegi.",
+      "version": "1.0.0",
+      "trust": "verified",
+      "categories": [
+        "veri"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "mongodb-mcp-server",
+        "config_fields": [
+          {
+            "key": "MDB_MCP_CONNECTION_STRING",
+            "kind": "env",
+            "label": "Baglanti Adresi",
+            "required": true,
+            "secret": true,
+            "placeholder": "mongodb+srv://kullanici:parola@kume.mongodb.net"
+          }
+        ]
+      }
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL (Postgres MCP Pro)",
+      "description": "PostgreSQL sorgulama, sema inceleme, indeks onerisi ve saglik analizi. (Eski resmi referans server arsivlendi ve SQL injection acigi tasiyor; bu bakimli muadil onun yerini alir.)",
+      "version": "0.3.0",
+      "trust": "community",
+      "categories": [
+        "veri"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "postgres-mcp",
+        "args": [
+          "--access-mode=restricted"
+        ],
+        "config_fields": [
+          {
+            "key": "DATABASE_URI",
+            "kind": "env",
+            "label": "Baglanti Adresi",
+            "description": "PostgreSQL baglanti URL'i. Varsayilan kisitli (salt-okunur) erisim modudur; yazma icin Gelismis'ten --access-mode=unrestricted verin.",
+            "required": true,
+            "secret": true,
+            "placeholder": "postgresql://kullanici:parola@localhost:5432/db",
+            "validate": "url"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "description": "Konteyner, imaj, volume ve compose yonetimi (yerel Docker'i kullanir).",
+      "version": "0.2.0",
+      "trust": "community",
+      "categories": [
+        "devops"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "mcp-server-docker"
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "description": "Obsidian kasanizda not okuma/yazma/arama (Local REST API eklentisi gerekir).",
+      "version": "0.2.0",
+      "trust": "community",
+      "categories": [
+        "not",
+        "hafiza"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "mcp-obsidian",
+        "config_fields": [
+          {
+            "key": "OBSIDIAN_API_KEY",
+            "kind": "env",
+            "label": "Obsidian REST API Key",
+            "required": true,
+            "secret": true,
+            "description": "Obsidian > Local REST API eklentisi ayarlarindan."
+          },
+          {
+            "key": "OBSIDIAN_HOST",
+            "kind": "env",
+            "label": "Obsidian Host",
+            "required": false,
+            "placeholder": "127.0.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notion",
+      "name": "Notion (resmi)",
+      "description": "Notion calisma alaninizda sayfa/veritabani arama, okuma, olusturma ve guncelleme. Notion'in resmi MCP sunucusu (entegrasyon token'i ile).",
+      "version": "2.2.1",
+      "trust": "verified",
+      "categories": [
+        "not",
+        "is-yonetimi"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@notionhq/notion-mcp-server",
+        "config_fields": [
+          {
+            "key": "NOTION_TOKEN",
+            "kind": "env",
+            "label": "Notion Integration Token",
+            "required": true,
+            "secret": true,
+            "placeholder": "ntn_...",
+            "description": "notion.so > Settings > Connections > entegrasyonlar'dan olusturup ilgili sayfalari entegrasyona baglayin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sequential-thinking",
+      "name": "Sequential Thinking (resmi)",
+      "description": "Karmasik problemleri adim adim dusunme araci. Resmi referans server.",
+      "version": "2025.0.0",
+      "trust": "verified",
+      "categories": [
+        "dusunme"
+      ],
+      "install": {
+        "type": "npx",
+        "package": "@modelcontextprotocol/server-sequential-thinking"
+      }
+    },
+    {
+      "id": "time-resmi",
+      "name": "Time (resmi)",
+      "description": "Saat dilimi donusumleri ve guncel zaman.",
+      "version": "2025.0.0",
+      "trust": "verified",
+      "categories": [
+        "yardimci"
+      ],
+      "install": {
+        "type": "pip",
+        "package": "mcp-server-time"
+      }
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face (resmi)",
+      "description": "Hugging Face Hub'da model, veri kumesi ve Space arama/inceleme + topluluk araclari. Hugging Face'in resmi uzak MCP sunucusu; kurulum gerektirmez.",
+      "version": "1.0.0",
+      "trust": "verified",
+      "categories": [
+        "ai",
+        "arama"
+      ],
+      "install": {
+        "type": "http",
+        "url": "https://huggingface.co/mcp",
+        "config_fields": [
+          {
+            "key": "Authorization",
+            "kind": "env",
+            "label": "HF Token (Bearer ...)",
+            "required": true,
+            "secret": true,
+            "placeholder": "Bearer hf_...",
+            "description": "huggingface.co > Settings > Access Tokens'tan olusturun; \"Bearer hf_...\" biciminde girin.",
+            "validate": "bearer"
+          }
+        ]
+      }
+    }
+  ]
+}

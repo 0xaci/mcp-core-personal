@@ -1,0 +1,55 @@
+<Window x:Class="McpCorePersonal.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title="MCP Core Personal"
+        Width="1280" Height="820"
+        MinWidth="1024" MinHeight="720"
+        WindowStartupLocation="CenterScreen"
+        Background="#0c1626"
+        PreviewKeyDown="Window_PreviewKeyDown"
+        Closing="Window_Closing"
+        StateChanged="Window_StateChanged">
+
+    <Grid>
+        <!-- Dashboard host -->
+        <wv2:WebView2 x:Name="WebView" Visibility="Collapsed" />
+
+        <!-- Yukleniyor ekrani (backend hazir olana kadar) -->
+        <Grid x:Name="LoadingOverlay" Background="#0c1626">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="MCP Core Personal"
+                           Foreground="#e8eefc" FontSize="22" FontWeight="SemiBold"
+                           HorizontalAlignment="Center" Margin="0,0,0,14"/>
+                <TextBlock x:Name="LoadingText"
+                           Foreground="#9bb2d8" FontSize="14"
+                           HorizontalAlignment="Center"/>
+                <!-- IsIndeterminate baslangicta acik; overlay gizlenince
+                     code-behind kapatir (WPF bilinen davranisi: Collapsed
+                     olsa bile storyboard calisip surekli CPU/GPU tuketir) -->
+                <ProgressBar x:Name="LoadingProgress" IsIndeterminate="True"
+                             Width="220" Height="4"
+                             Margin="0,18,0,0" Background="#14243d"
+                             Foreground="#4f8cff" BorderThickness="0"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Hata ekrani (timeout / backend crash) -->
+        <Grid x:Name="ErrorOverlay" Background="#0c1626" Visibility="Collapsed">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center"
+                        MaxWidth="460">
+                <TextBlock x:Name="ErrorTitle"
+                           Foreground="#ff8a8a" FontSize="20" FontWeight="SemiBold"
+                           HorizontalAlignment="Center" Margin="0,0,0,12"/>
+                <TextBlock x:Name="ErrorText"
+                           Foreground="#9bb2d8" FontSize="14" TextWrapping="Wrap"
+                           TextAlignment="Center" Margin="0,0,0,20"/>
+                <Button x:Name="RetryButton"
+                        Click="RetryButton_Click"
+                        Padding="18,8" FontSize="14" Cursor="Hand"
+                        HorizontalAlignment="Center"
+                        Background="#4f8cff" Foreground="White" BorderThickness="0"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

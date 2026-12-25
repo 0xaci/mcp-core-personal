@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Build / dist output
+build/
+dist/
+dist - Copy/
+*.spec.bak
+# PyInstaller build_boost.ps1 her derlemede yeniden uretir (kaynak degil)
+MCP-Power-Boost.spec
+
+# Arsiv / paketleme ciktilari (kaynak degil; ornek: mcpcore.zip)
+*.zip
+
+# Web sitesi dagitim ikilisi (kaynak degil; installer siteye ayrica yuklenir)
+web page/**/*.exe
+
+# Runtime / local data
+.testdashboard/
+.testhome/
+*.log
+*.db
+*.sqlite*
+data/
+logs/
+tmp/
+
+# Node / frontend
+node_modules/
+*.tsbuildinfo
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# AI assistant state / notes
+.ai/
+.ai-infra/
+.agents/
+.claude/
+.codex/
+.cursor/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Secrets
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Live website counters
+web page/data/
+web page/release/

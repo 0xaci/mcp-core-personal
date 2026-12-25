@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    MCP Core Personal — Windows WebView2 native shell.
+    Tek hedef: WPF + WebView2 host. Python backend ayri process olarak
+    yonetilir; dashboard tarayicida degil bu pencerede acilir.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <UseWPF>true</UseWPF>
+    <!-- Tray icon (System.Windows.Forms.NotifyIcon) icin WinForms birlikte acik. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>McpCorePersonal.Desktop</RootNamespace>
+    <!-- Cikti exe adi = launcher (kullanicinin cift tikladigi). Backend ayri
+         exe: mcp-core-backend.exe (PyInstaller). -->
+    <AssemblyName>MCP-CORE-Personal</AssemblyName>
+    <Product>MCP Core Personal</Product>
+    <AssemblyTitle>MCP Core Personal</AssemblyTitle>
+    <Version>2.1.1</Version>
+    <FileVersion>2.1.1.0</FileVersion>
+    <Company>MCP Core</Company>
+    <ApplicationIcon>AppIcon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!--
+      Boyut: framework-dependent (kendi .NET runtime'ini paketLEMEZ) -> exe
+      ~180MB yerine ~30MB. Hedefte .NET Desktop Runtime gerekir (installer
+      kontrol eder); RollForward=Major ile daha yeni major'a (or. .NET 10) gecis
+      serbest, boylece sabit 8.x runtime sarti yoktur. (Tek-dosya sikistirma
+      yalniz self-contained'da desteklenir; framework-dependent zaten kucuk.)
+    -->
+    <SelfContained>false</SelfContained>
+    <RollForward>Major</RollForward>
+    <!-- WFAC010: WinForms, DPI'yi manifest yerine API ile ister; biz WPF host'uz
+         ve PerMonitorV2'yi app.manifest ile veriyoruz (WPF dogru mekanizma). -->
+    <NoWarn>$(NoWarn);WFAC010</NoWarn>
+  </PropertyGroup>
+
+  <!--
+    UseWindowsForms implicit olarak 'global using System.Windows.Forms' ekler ve
+    WPF (System.Windows) ile cakisir (Application, KeyEventArgs ambiguous). Tray
+    disinda WinForms kullanilmadigi icin implicit Forms namespace'ini kaldiririz;
+    TrayService kendi 'using System.Windows.Forms' bildirimini kullanir.
+  -->
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4129.50" />
+  </ItemGroup>
+
+  <!-- Tray + pencere ikonu tek-exe'de diskte olmaz; gomulu kaynaktan yuklenir. -->
+  <ItemGroup>
+    <EmbeddedResource Include="AppIcon.ico">
+      <LogicalName>AppIcon.ico</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <!--
+    Tek-exe dagitim: build_exe.ps1 PyInstaller backend'ini publish'ten ONCE
+    desktop-shell\mcp-core-backend.exe olarak kopyalar; burada gomulu kaynak
+    olur ve calismada LocalAppData'ya cikartilip baslatilir (PythonBackendService).
+    Dev `dotnet build`'de dosya yoksa gomulmez -> python run.py fallback.
+  -->
+  <ItemGroup Condition="Exists('mcp-core-backend.exe')">
+    <EmbeddedResource Include="mcp-core-backend.exe">
+      <LogicalName>mcp-core-backend.exe</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

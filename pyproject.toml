@@ -1,0 +1,82 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-core-personal"
+version = "2.1.1"
+description = "Windows personal MCP control center"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE.txt"]
+authors = [{ name = "MCP-CORE Studio" }]
+keywords = ["mcp", "windows", "personal", "local"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Win32 (MS Windows)",
+  "Intended Audience :: End Users/Desktop",
+  "Operating System :: Microsoft :: Windows :: Windows 10",
+  "Operating System :: Microsoft :: Windows :: Windows 11",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Utilities"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://mcpcorestudio.com/"
+Repository = "https://github.com/0xaci/mcp-core-personal"
+Issues = "https://github.com/0xaci/mcp-core-personal/issues"
+
+[project.optional-dependencies]
+# Source-only compatibility UI. The distributed Windows product uses the .NET
+# WebView2 shell and does not install or bundle this legacy Python UI stack.
+desktop = [
+  "pillow>=10",
+  "pystray>=0.19",
+  "pywebview>=4",
+]
+dev = [
+  "bandit>=1.8",
+  "coverage>=7",
+  "mypy>=1.15",
+  "pillow>=10",
+  "pip-audit>=2.7",
+  "pytest>=8",
+  "pyinstaller>=6",
+  "ruff>=0.11",
+]
+
+[project.scripts]
+mcpcore-personal = "mcpcore.__main__:main"
+
+[tool.setuptools]
+packages = ["mcpcore", "mcpcore.modules", "mcpcore.desktop",
+            "mcpcore.runtimes", "mcpcore.update"]
+py-modules = ["run"]
+# Static assets are enumerated explicitly below. Disabling implicit namespace
+# data discovery avoids setuptools treating asset folders as Python packages.
+include-package-data = false
+
+[tool.setuptools.package-data]
+mcpcore = [
+  "catalog/curated.json",
+  "web/templates/*.html",
+  "web/static/css/*.css",
+  "web/static/js/*.js",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+files = ["mcpcore", "run.py"]
+ignore_missing_imports = true
+
+[tool.ruff.lint]
+# Release-blocking correctness rules. Broader style modernization is kept
+# separate so existing user-facing behavior is not changed mechanically.
+select = ["E9", "F63", "F7", "F82"]
