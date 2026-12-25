@@ -1,6 +1,6 @@
 # MCP-CORE Personal
 
-[English](README.md) · [Web sitesi](https://mcpcorestudio.com/) · [İndir](https://mcpcorestudio.com/#download) · [Sürüm notları](CHANGELOG.md)
+[English](README.md) · [Web sitesi](https://mcpcorestudio.com/) · [İndir](https://github.com/0xaci/mcp-core-personal/releases/latest) · [Sürüm notları](CHANGELOG.md)
 
 Windows için açık kaynaklı, yerel çalışan MCP (Model Context Protocol) kontrol
 merkezi. MCP sunucularını bulun, kurun ve Claude, Cursor, VS Code, Codex gibi AI
@@ -25,9 +25,9 @@ uygulamalarını hepsine tek bir gateway adresiyle bağlayın.
 ## Kurulum
 
 Windows 10/11 x64 gerekir. Kurulum dosyasını
-[mcpcorestudio.com](https://mcpcorestudio.com/#download) adresinden indirin.
-Dosya kod imzası taşımadığı için Windows uyarı gösterebilir; SHA-256 değerini
-indirme sayfasındakiyle karşılaştırın.
+[GitHub Releases](https://github.com/0xaci/mcp-core-personal/releases/latest)
+sayfasından indirin. Dosya kod imzası taşımadığı için Windows uyarı gösterebilir;
+SHA-256 değerini sürüm notlarındakiyle karşılaştırın.
 
 Kurulum dosyası ve bu kaynak kod MIT lisanslıdır. Elinizdeki 2.1.1 kurulumu eski
 kullanıcı sözleşmesini gösteriyorsa proje açık kaynak olmadan önce derlenmiştir;

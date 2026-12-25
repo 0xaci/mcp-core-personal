@@ -1,6 +1,6 @@
 # MCP-CORE Personal
 
-[Türkçe](README.tr.md) · [Website](https://mcpcorestudio.com/) · [Download](https://mcpcorestudio.com/#download) · [Changelog](CHANGELOG.md)
+[Türkçe](README.tr.md) · [Website](https://mcpcorestudio.com/) · [Download](https://github.com/0xaci/mcp-core-personal/releases/latest) · [Changelog](CHANGELOG.md)
 
 An open-source, local-first control center for MCP (Model Context Protocol)
 servers on Windows. Find MCP servers, install them, and connect Claude, Cursor,
@@ -26,9 +26,9 @@ VS Code, Codex and other AI apps to all of them through one gateway URL.
 ## Install
 
 Windows 10/11 x64. Get the installer from
-[mcpcorestudio.com](https://mcpcorestudio.com/#download). It is not
-code-signed, so Windows may show a warning; compare its SHA-256 with the value
-on the download page.
+[GitHub Releases](https://github.com/0xaci/mcp-core-personal/releases/latest).
+It is not code-signed, so Windows may show a warning; compare its SHA-256 with
+the value in the release notes.
 
 The installer and this source are MIT licensed. If your 2.1.1 installer shows an
 older end user license agreement, it was built before the project became open
