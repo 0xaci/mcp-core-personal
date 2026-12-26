@@ -179,3 +179,18 @@ def test_backend_i18n_catalog_complete():
     missing = [key for key, entry in MESSAGES.items()
                if not all(entry.get(lang) for lang in LANGS)]
     assert not missing, f"eksik dil girdileri: {missing}"
+
+
+def test_curated_catalog_is_translated_and_searchable_in_english():
+    """Katalog aciklamalari EN arayuzde Ingilizce gorunur ve aranir."""
+    import json
+
+    from mcpcore.modules.sources import CuratedAdapter
+
+    entries = json.loads((ROOT / "mcpcore" / "catalog" / "curated.json")
+                         .read_text(encoding="utf-8"))["entries"]
+    for entry in entries:
+        assert tphrase(entry["description"]) == entry["description_en"], (
+            entry["id"])
+    for word in ("file", "database", "browser"):
+        assert CuratedAdapter().search(word), word

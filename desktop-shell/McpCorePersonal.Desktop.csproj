@@ -20,8 +20,8 @@
     <AssemblyName>MCP-CORE-Personal</AssemblyName>
     <Product>MCP Core Personal</Product>
     <AssemblyTitle>MCP Core Personal</AssemblyTitle>
-    <Version>2.1.1</Version>
-    <FileVersion>2.1.1.0</FileVersion>
+    <Version>2.1.2</Version>
+    <FileVersion>2.1.2.0</FileVersion>
     <Company>MCP Core</Company>
     <ApplicationIcon>AppIcon.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>

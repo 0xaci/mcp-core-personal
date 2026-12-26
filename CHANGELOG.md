@@ -1,10 +1,16 @@
 # Changelog
 
-## Unreleased
+## 2.1.2
 
+- The recommended catalog is now fully translated: in the English interface,
+  server descriptions, requirements, form fields and hints were still shown in
+  Turkish.
+- Catalog search now matches English words. Searching for "database" or
+  "browser" used to return nothing from the recommended catalog.
+- Translated the remaining Turkish text on the first-run, install, gateway,
+  Power-Boost and tool activity screens.
 - The project is now open source under the MIT License. The former end user
-  license agreement was removed; the 2.1.1 installer was rebuilt with the MIT
-  License text. Application behaviour is unchanged.
+  license agreement was removed.
 
 ## 2.1.1
 

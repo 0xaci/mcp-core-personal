@@ -2,26 +2,41 @@
 
 [Türkçe](README.tr.md) · [Website](https://mcpcorestudio.com/) · [Download](https://github.com/0xaci/mcp-core-personal/releases/latest) · [Changelog](CHANGELOG.md)
 
-An open-source, local-first control center for MCP (Model Context Protocol)
-servers on Windows. Find MCP servers, install them, and connect Claude, Cursor,
-VS Code, Codex and other AI apps to all of them through one gateway URL.
+**The easy way to run MCP servers on Windows.** Find a server, click Install,
+and connect Claude, Cursor, VS Code or Codex to all of your servers through one
+local URL. No JSON editing, no terminal, no account.
 
-![Dashboard](web%20page/assets/img/screens/dashboard.png)
+![Installing an MCP server and connecting Claude Desktop](docs/media/demo.gif)
+
+**[Download for Windows](https://github.com/0xaci/mcp-core-personal/releases/latest)**
+(free, MIT licensed) · or [run it from source](#run-from-source)
+
+## Why use it?
+
+| Without it | With MCP-CORE |
+| --- | --- |
+| Edit a JSON or TOML file for every app and every server | Each app gets one entry: `http://localhost:8787/mcp` |
+| Install Node.js, Python and uv yourself | The app installs and updates them in its own folder |
+| A server fails and the AI app says little about it | Logs, live tool calls, durations and errors in one place |
+| An update breaks a server | A failed update rolls back to the last working version |
+
+It is a good fit if you use more than one AI app, or more than two or three MCP
+servers, on Windows. If you use one server in one app, editing the config file
+by hand is simpler. macOS and Linux are not supported.
 
 ## Features
 
-- **Catalog and manual install:** search several sources, or scan a command,
-  package, Docker recipe or `server.json` URL and review it before installing.
-- **One gateway:** every installed server is served from
-  `http://localhost:8787/mcp`.
+- **Catalog:** 42 recommended servers, plus search in the official MCP Registry
+  and Smithery.
+- **Manual install:** scan a command, package, Docker recipe or `server.json`
+  URL and review it before installing.
 - **AI app connections:** writes the client configuration for you and backs up
   the existing file first.
-- **Managed runtimes:** installs and updates Node.js, Python and uv when needed.
-- **Tool activity:** live tool calls, durations and errors.
-- **Safe updates:** a failed MCP update rolls back to the last working version.
+- **Tool activity:** live tool calls, durations and errors, with CSV and JSON
+  export.
 - **Power-Boost:** optional extra tools for supported MCP servers.
-- **Local data:** no account; settings, credentials and history stay on your PC.
-- **Turkish and English** interface.
+- **Local data:** settings, credentials and history stay on your PC.
+- **English and Turkish** interface.
 
 ## Install
 
@@ -29,10 +44,6 @@ Windows 10/11 x64. Get the installer from
 [GitHub Releases](https://github.com/0xaci/mcp-core-personal/releases/latest).
 It is not code-signed, so Windows may show a warning; compare its SHA-256 with
 the value in the release notes.
-
-The installer and this source are MIT licensed. If your 2.1.1 installer shows an
-older end user license agreement, it was built before the project became open
-source; download the current build.
 
 ## Run from source
 

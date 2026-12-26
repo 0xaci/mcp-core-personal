@@ -8,7 +8,7 @@ database, no framework, no admin panel.
 
 ```
 index.php          Homepage (hero, summary, 4-step flow, features, screens, download, FAQ)
-changelog.php      Release notes (2.1.1 current; earlier releases retained)
+changelog.php      Release notes (2.1.2 current; earlier releases retained)
 docs.php           Quick-start documentation
 privacy.php        Privacy page
 includes/
@@ -35,7 +35,7 @@ Upload the contents of this folder to `public_html/` so `index.php` sits at
      `{ "downloads": 0, "rating_sum": 0, "rating_count": 0 }`
      (rating average = rating_sum / rating_count, shown to 1 decimal).
 3. Upload the Windows installer to
-   `downloads/mcp-core-personal/MCP-CORE-Personal-Setup-2.1.1.exe`
+   `downloads/mcp-core-personal/MCP-CORE-Personal-Setup-2.1.2.exe`
    (exact name, case-sensitive — the download button redirects to it).
    This release is intentionally unsigned. Keep the visible unsigned warning
    and published SHA-256 value intact so visitors can make an informed choice
@@ -50,18 +50,18 @@ Upload the contents of this folder to `public_html/` so `index.php` sits at
 > do NOT upload `data/stats.json`** (and you don't need to re-upload the big
 > `.exe` installer either — it rarely changes).
 
-For the 2.1.1 deployment, build a single archive that includes the
+For the 2.1.2 deployment, build a single archive that includes the
 installer:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\build-release.ps1 `
-  -InstallerPath .\downloads\mcp-core-personal\MCP-CORE-Personal-Setup-2.1.1.exe `
+  -InstallerPath .\downloads\mcp-core-personal\MCP-CORE-Personal-Setup-2.1.2.exe `
   -AllowUnsignedInstaller
 ```
 
 The command verifies the PHP release constants, `latest.json`, checksum
 sidecar, and installer bytes before producing
-`release/mcpcorestudio-site-2.1.1.zip`. The archive excludes
+`release/mcpcorestudio-site-2.1.2.zip`. The archive excludes
 `data/stats.json` and local tooling, so extracting it over the live site does
 not reset counters. For later site-only updates, omit `-InstallerPath` and
 `-AllowUnsignedInstaller`; that mode verifies the already-hosted installer and
@@ -81,7 +81,7 @@ SHA-256 validation remain mandatory:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\build-release.ps1 `
-  -InstallerPath C:\release\MCP-CORE-Personal-Setup-2.1.1.exe `
+  -InstallerPath C:\release\MCP-CORE-Personal-Setup-2.1.2.exe `
   -AllowUnsignedInstaller
 ```
 

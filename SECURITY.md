@@ -13,5 +13,5 @@ data from logs before sending them.
   MCP endpoint to anyone holding the keyed address.
 - Installed MCP servers are third-party programs running with your Windows
   account's permissions. Install only servers you trust.
-- The published 2.1.1 installer is not Authenticode-signed. Compare its SHA-256
+- The published 2.1.2 installer is not Authenticode-signed. Compare its SHA-256
   with the value on the download page.

@@ -43,7 +43,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-EXTENDER_VERSION = "2.1.1"
+EXTENDER_VERSION = "2.1.2"
 MCP_PROTOCOL_VERSION = "2025-06-18"
 
 # mcpcore/__init__.py tum modulleri (Gateway, Tunnel, ...) toptan import eder.

@@ -13,24 +13,24 @@ declare(strict_types=1);
 const SITE_NAME      = 'MCP-CORE Personal';
 const SITE_URL       = 'https://mcpcorestudio.com';
 // Product/docs version and public download channel.
-const APP_VERSION    = '2.1.1';
-const RELEASE_DATE   = '2026-08-25';
+const APP_VERSION    = '2.1.2';
+const RELEASE_DATE   = '2026-12-26';
 const PLATFORM       = 'Windows 10/11 x64';
-const STABLE_VERSION = '2.1.1';
-const STABLE_RELEASE_DATE = '2026-08-25';
+const STABLE_VERSION = '2.1.2';
+const STABLE_RELEASE_DATE = '2026-12-26';
 // Must match the actual file in downloads/mcp-core-personal/ (case-sensitive
 // on Linux/cPanel) and latest.json's download_url.
-const INSTALLER_FILE = 'MCP-CORE-Personal-Setup-2.1.1.exe';
+const INSTALLER_FILE = 'MCP-CORE-Personal-Setup-2.1.2.exe';
 const DOWNLOAD_URL   = SITE_URL . '/downloads/mcp-core-personal/' . INSTALLER_FILE;
 const LATEST_JSON    = SITE_URL . '/downloads/mcp-core-personal/latest.json';
 const CONTACT_EMAIL  = 'info@mcpcorestudio.com';
 const GITHUB_URL     = 'https://github.com/0xaci/mcp-core-personal';
 
-// Real values of the published 2.1.1 installer. This release is intentionally
+// Real values of the published 2.1.2 installer. This release is intentionally
 // unsigned; its integrity is published with SHA-256 instead of being described
 // as Authenticode-signed. Keep these fields in sync with latest.json.
 const FILE_SIZE_TEXT = '24.8 MB';
-const SHA256_TEXT    = '92f4b47b8189d1f5d24f3e4c9a1bb3413631cf430866e3b9242b97aac08f1917';
+const SHA256_TEXT    = '99cc63683cd1f4d8cc438eeb138a8d631a74a4f863e5f9a37250746d7130547a';
 
 // Max stars for the rating widget. The download count and the rating average
 // are REAL, live values from data/stats.json (see includes/stats.php) — driven

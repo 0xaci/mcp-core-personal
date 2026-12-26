@@ -64,14 +64,14 @@ def test_public_site_counters_and_endpoints_fail_safely():
 
     assert "header('Allow: GET, HEAD')" in download
     assert "if ($method === 'GET')" in download
-    assert "const APP_VERSION    = '2.1.1';" in config
-    assert "const STABLE_VERSION = '2.1.1';" in config
+    assert "const APP_VERSION    = '2.1.2';" in config
+    assert "const STABLE_VERSION = '2.1.2';" in config
     assert "const DEFAULT_LANG    = 'tr';" in i18n
     assert "session_start()" not in index
-    assert changelog.index("'version' => '2.1.1'") < changelog.index(
+    assert changelog.index("'version' => '2.1.2'") < changelog.index(
         "'version' => '2.1.0'"
     )
-    assert metadata["latest_version"] == "2.1.1"
+    assert metadata["latest_version"] == "2.1.2"
     assert metadata["download_url"].startswith("https://")
     assert len(metadata["sha256"]) == 64
     assert checksum == f"{metadata['sha256'].upper()}  {installer_name}"
@@ -88,13 +88,13 @@ def test_public_site_seo_accessibility_and_performance_contracts():
     rating = (site / "rate.php").read_text(encoding="utf-8")
     release_script = (site / "build-release.ps1").read_text(encoding="utf-8")
     htaccess = (site / ".htaccess").read_text(encoding="utf-8")
-    og_image = site / "assets" / "img" / "og-mcp-core-personal-2.1.1.png"
+    og_image = site / "assets" / "img" / "og-mcp-core-personal-2.1.2.png"
 
     for marker in (
         'rel="canonical"', 'hreflang="tr"', 'hreflang="en"',
         "'@type' => 'Organization'", "'@type' => 'WebSite'",
         "JSON_HEX_TAG", "og:image:width", "og:updated_time",
-        "og-mcp-core-personal-2.1.1.png", 'twitter:card" content="summary_large_image',
+        "og-mcp-core-personal-2.1.2.png", 'twitter:card" content="summary_large_image',
     ):
         assert marker in header
     assert "aria-controls=\"site-nav\"" in header

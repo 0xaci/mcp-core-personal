@@ -19,7 +19,7 @@ function pick(array $pair): string
  * Documentation content. Grouped into titled sections; each item is a
  * term + description pair, both TR + EN (no database, no i18n keys needed
  * for body copy — kept inline so the page is the single source of truth).
- * Reflects the real desktop app (v2.1.1): account-private data and runtimes,
+ * Reflects the real desktop app (v2.1.2): account-private data and runtimes,
  * scan-first manual installation, verified updates and safe lifecycle actions.
  */
 $sections = [
@@ -169,8 +169,8 @@ $sections = [
         'items' => [
             [['tr' => 'Güncelleyin',
               'en' => 'Update'],
-             ['tr' => 'Açılışta yeni sürüm kontrol edilir. HTTPS adresi ve SHA-256 zorunludur; imzalı paketlerde Authenticode yayıncısı da doğrulanır. Bu 2.1.1 kurulumu imzasız yayımlandığı için Windows uyarı gösterebilir ve sonraki sürüme geçişte siteden manuel indirme gerekebilir.',
-              'en' => 'A version check runs at startup. HTTPS and SHA-256 are mandatory, with Authenticode publisher verification for signed packages. Because this 2.1.1 installer is published unsigned, Windows may warn and a future upgrade may require a manual download from the website.']],
+             ['tr' => 'Açılışta yeni sürüm kontrol edilir. HTTPS adresi ve SHA-256 zorunludur; imzalı paketlerde Authenticode yayıncısı da doğrulanır. Bu 2.1.2 kurulumu imzasız yayımlandığı için Windows uyarı gösterebilir ve sonraki sürüme geçişte siteden manuel indirme gerekebilir.',
+              'en' => 'A version check runs at startup. HTTPS and SHA-256 are mandatory, with Authenticode publisher verification for signed packages. Because this 2.1.2 installer is published unsigned, Windows may warn and a future upgrade may require a manual download from the website.']],
             [['tr' => 'Kalıntısız kaldırın',
               'en' => 'Uninstall cleanly'],
              ['tr' => 'Kaldırma sırasında “tam kaldırma” seçerseniz uygulama verisi, paylaşılan çalışma zamanları ve AI istemci bağlantıları da temizlenir; “yalnızca program” seçeneği verinizi korur.',
@@ -191,8 +191,8 @@ $sections = [
               'en' => 'Most clients need a restart after a config change. Follow the restart note on the connection screen and verify the gateway URL.']],
             [['tr' => 'Tool şeması görünüyor ancak çağrı HTTP 404 dönüyor',
               'en' => 'The tool schema is visible but invocation returns HTTP 404'],
-             ['tr' => '2.1.1 gateway geçerli JSON-RPC çağrılarını connector ve reverse-proxy yol varyantlarında güvenli biçimde karşılar. Eski build kullanıyorsanız güncelleyin; ardından Gateway tanılarında canlı katalog sayısını ve AI oturumuna son iletilen katalog sürümünü kontrol edin.',
-              'en' => 'The 2.1.1 gateway safely accepts valid JSON-RPC calls across connector and reverse-proxy path variants. If you use an older build, update it, then check the live catalog count and the latest catalog revision delivered to the AI session in Gateway diagnostics.']],
+             ['tr' => '2.1.2 gateway geçerli JSON-RPC çağrılarını connector ve reverse-proxy yol varyantlarında güvenli biçimde karşılar. Eski build kullanıyorsanız güncelleyin; ardından Gateway tanılarında canlı katalog sayısını ve AI oturumuna son iletilen katalog sürümünü kontrol edin.',
+              'en' => 'The 2.1.2 gateway safely accepts valid JSON-RPC calls across connector and reverse-proxy path variants. If you use an older build, update it, then check the live catalog count and the latest catalog revision delivered to the AI session in Gateway diagnostics.']],
             [['tr' => 'Tanılama paketi',
               'en' => 'Diagnostics bundle'],
              ['tr' => 'Tanılama sekmesinden sağlık kontrolü çalıştırıp günlükleri ve tanılama paketini alarak sorunu paylaşılabilir hale getirin.',

@@ -17,17 +17,31 @@ function pick(array $pair): string
 }
 
 /**
- * Release notes. 2.1.1 is the current public build. Only the current entry
+ * Release notes. 2.1.2 is the current public build. Only the current entry
  * carries a download link; its checksum and unsigned status are disclosed on
  * the download card.
  */
 $releases = [
     [
-        'version' => '2.1.1',
-        'anchor'  => 'v2-1-1',
+        'version' => '2.1.2',
+        'anchor'  => 'v2-1-2',
         'date'    => RELEASE_DATE,
         'status'  => 'released',
         'download'=> url('download.php'),
+        'highlights' => [
+            ['tr' => 'MCP-CORE Personal artık MIT lisansıyla açık kaynak.',
+             'en' => 'MCP-CORE Personal is now open source under the MIT License.'],
+            ['tr' => 'İngilizce arayüzde Türkçe kalan katalog açıklamaları, gereksinimler ve form alanları çevrildi; katalog araması İngilizce kelimeleri de buluyor.',
+             'en' => 'Catalog descriptions, requirements and form fields that stayed Turkish in the English interface are translated, and catalog search now matches English words.'],
+        ],
+        'fixes' => [],
+    ],
+    [
+        'version' => '2.1.1',
+        'anchor'  => 'v2-1-1',
+        'date'    => '2026-08-25',
+        'status'  => 'released',
+        'download'=> null,
         'highlights' => [
             ['tr' => 'Power-Boost artık kurucunun gerçek bir parçası: güncel 2.1.1 yöneticisi uygulamadaki Power-Boost sayfasından ve Başlat menüsünden açılıyor. Canlı Boost araçları, katalog sınırı uygulayan AI connector’larında taban araçların arkasında kaybolmaması için öncelikli ilan ediliyor.',
              'en' => 'Power-Boost is now an actual part of the installer: the current 2.1.1 manager opens from the app’s Power-Boost page and the Start menu. Live Boost tools are advertised first so AI connectors with catalog limits do not drop them behind base tools.'],

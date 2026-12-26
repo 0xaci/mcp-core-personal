@@ -1385,6 +1385,131 @@ Object.assign(EN_FRAG, {
 
 /* Sablon icindeki cok-satirli metin dugumleri (girinti + satir kirilmasi)
    tek-satir sozluk anahtariyla eslessin diye boslukla-sadelestirilmis indeks. */
+// Katalog girdilerinin (curated.json) ve kalan metinlerin İngilizcesi.
+Object.assign(EN, {
+  "Dosya okuma/yazma/arama. Resmi referans server; erisim verdiginiz klasorlerle sinirlanir.":"Read, write and search files. Official reference server, limited to the folders you allow.",
+  "Terminal komutlari calistirma, surec yonetimi ve dosya islemleri; PDF/DOCX/XLSX okuma-duzenleme. Arsivlenmis Windows CLI ve Newman araclarinin yerine bakimli ve genis kapsamli secenek.":"Run terminal commands, manage processes and work with files; read and edit PDF, DOCX and XLSX. A maintained replacement for the archived Windows CLI and Newman tools.",
+  "Web sayfasi indirme ve LLM icin markdown'a cevirme. Resmi referans server.":"Downloads web pages and converts them to Markdown for the model. Official reference server.",
+  "Bilgi grafigi tabanli kalici hafiza. Resmi referans server.":"Persistent memory based on a knowledge graph. Official reference server.",
+  "Markdown dosyalarinda yerel, insan-okur kalici hafiza/not sistemi.":"Local, human-readable persistent memory and notes stored in Markdown files.",
+  "Word, Excel, PowerPoint, PDF ve daha fazlasini markdown'a cevirir. Microsoft resmi paketi.":"Converts Word, Excel, PowerPoint, PDF and more to Markdown. Official Microsoft package.",
+  "DOCX/ODT, XLSX/ODS ve PPTX/ODP belgelerini tek MCP ile okur, olusturur ve duzenler. Hedefli metin, hucre/formul, slayt, disari aktarma ve Office/OpenDocument format donusumu sunar.":"Reads, creates and edits DOCX/ODT, XLSX/ODS and PPTX/ODP documents with one MCP. Offers targeted text, cell and formula, slide, export and Office/OpenDocument conversion tools.",
+  "Bilgisayarda KURULU Outlook'a baglanir (COM; bulut/OAuth yok): mail listeleme, tam govde okuma, gonderme, yanit, arama, klasor tasima, ekler + takvim ve gorevler (29 arac).":"Connects to the Outlook INSTALLED on this PC (COM; no cloud or OAuth): list, read, send, reply to, search and move mail, attachments, plus calendar and tasks (29 tools).",
+  "Outlook e-posta/takvim erisimi (Microsoft Graph, cihaz girisiyle). Yerel Outlook icin 'Outlook (yerel masaustu)' girdisini tercih edin.":"Outlook mail and calendar access (Microsoft Graph, device sign-in). For Outlook installed on this PC, prefer the 'Outlook (local desktop)' entry.",
+  "Chrome'u baslatip kontrol etme, sayfa inceleme, performans/ag analizi, ekran goruntusu.":"Starts and controls Chrome: page inspection, performance and network analysis, screenshots.",
+  "Tarayici otomasyonu: sayfa gezinme, form doldurma, test ve kazima.":"Browser automation: navigate pages, fill in forms, test and scrape.",
+  "Postman koleksiyonlari, ortamlar ve API testleri (Postman API anahtariyla).":"Postman collections, environments and API tests (with a Postman API key).",
+  "Yerel git depolari: status, diff, commit, log, branch islemleri.":"Local Git repositories: status, diff, commit, log and branch operations.",
+  "Repo, issue, PR, actions yonetimi. GitHub'in resmi uzak MCP'si; kurulum gerektirmez.":"Manage repositories, issues, pull requests and actions. GitHub's official remote MCP; nothing to install.",
+  "GitLab projeleri, merge request, issue ve pipeline yonetimi. GitLab'in resmi uzak MCP sunucusuna OAuth ile baglanir; GitLab.com ve Self-Managed desteklidir.":"Manage GitLab projects, merge requests, issues and pipelines. Connects to GitLab's official remote MCP server with OAuth; supports GitLab.com and Self-Managed.",
+  "kubectl tabanli kume yonetimi: pod, deployment, log, apply. Mevcut kubeconfig'i kullanir.":"kubectl-based cluster management: pods, deployments, logs, apply. Uses your existing kubeconfig.",
+  "Uzak sunucularda SSH ile komut calistirma. Tek kurulumda birden cok sunucu tanimlanabilir; AI araclari sunucuyu adiyla secer.":"Runs commands on remote servers over SSH. One installation can hold several servers; the AI picks a server by name.",
+  "Azure kaynaklari: storage, cosmos, app config ve daha fazlasi (az login oturumunu kullanir).":"Azure resources: storage, Cosmos DB, App Configuration and more (uses your az login session).",
+  "Elasticsearch indekslerinde arama, sorgu ve inceleme. Kullanimdan kaldirilan npm paketi yerine Elastic'in resmi Docker imajini kullanir.":"Search, query and inspect Elasticsearch indices. Uses Elastic's official Docker image instead of the deprecated npm package.",
+  "Jenkins job/build yonetimi: tetikleme, durum, loglar.":"Manage Jenkins jobs and builds: trigger, status, logs.",
+  "Jira, Confluence ve Compass verilerine Atlassian'in resmi Rovo MCP sunucusu uzerinden OAuth ile erisir.":"Accesses Jira, Confluence and Compass data with OAuth through Atlassian's official Rovo MCP server.",
+  "Jira ve Confluence Server/Data Center kurulumlari icin topluluk sunucusu. Atlassian Cloud kullaniyorsaniz resmi Rovo MCP kaydini tercih edin.":"Community server for Jira and Confluence Server/Data Center installations. On Atlassian Cloud, prefer the official Rovo MCP entry.",
+  "Web kazima ve tarama: JS render, derin tarama, yapilandirilmis veri cikarimi (ucretsiz katmani var).":"Web scraping and crawling: JavaScript rendering, deep crawls, structured data extraction (free tier available).",
+  "AI odakli web arama ve arastirma (ucretsiz katmani var).":"AI-focused web search and research (free tier available).",
+  "Gercek zamanli web arama, icerik cikarma ve tarama. Tavily'nin resmi uretim-hazir MCP sunucusu; ucretsiz katman var.":"Real-time web search, content extraction and crawling. Tavily's official production MCP server; free tier available.",
+  "API anahtari gerektirmeyen ucretsiz web arama + sayfa icerigi alma.":"Free web search and page content without an API key.",
+  "SQLite veritabaninda sorgu, sema inceleme ve CRUD. (Eski resmi referans server arsivlendi ve yamasiz SQL injection acigi tasiyor; bu bakimli muadil onun yerini alir.)":"Query, inspect the schema of and edit SQLite databases. (The old official reference server is archived and has an unpatched SQL injection flaw; this maintained alternative replaces it.)",
+  "Windows uygulamalarini erisilebilirlik agaci ve yerel UI Automation ile hizli ve isabetli kontrol eder; pencere, uygulama, fare, klavye, ekran durumu, dosya ve PowerShell araclari sunar. Piksel/OCR tabanli araclara gore birincil secenektir.":"Controls Windows apps quickly and accurately through the accessibility tree and native UI Automation; offers window, app, mouse, keyboard, screen state, file and PowerShell tools. The first choice over pixel/OCR-based tools.",
+  "Windows-MCP'nin erisilebilirlik agacinda goremedigi ozel cizimli veya GPU tabanli arayuzler icin gorsel/OCR geri-donus secenegi. Fare, klavye, ekran goruntusu ve metin tespitini birlikte sunar.":"Visual/OCR fallback for custom-drawn or GPU-based interfaces that Windows-MCP cannot see in the accessibility tree. Combines mouse, keyboard, screenshots and text detection.",
+  "Teams mesajlasma, kanal/sohbet okuma-yazma, arama ve kullanici yonetimi (Microsoft Graph). Ilk kullanimda 'authenticate' tool'u ile cihaz girisi yapilir.":"Teams messaging, reading and writing channels and chats, search and user management (Microsoft Graph). On first use, sign in on a device with the 'authenticate' tool.",
+  "Microsoft'un resmi uzak Word MCP sunucusu. OneDrive'daki Word belgelerini okur ve anlar, yeni belge olusturur, yorum ekler ve yorumlara yanit verir.":"Microsoft's official remote Word MCP server. Reads and understands Word documents in OneDrive, creates documents, adds comments and replies to them.",
+  "pptx olusturma, okuma ve duzenleme: slayt, metin, tablo, gorsel, sablon destegi (PowerPoint kurulumu gerekmez).":"Create, read and edit pptx files: slides, text, tables, images and templates (PowerPoint not required).",
+  "Kod yazarken kutuphanelerin GUNCEL dokumantasyonunu ve dogru API kullanimini getirir. Gelistiriciler icin en populer MCP'lerden; anahtarsiz calisir.":"Brings UP-TO-DATE library documentation and correct API usage while you write code. One of the most popular MCPs for developers; works without a key.",
+  "Brave'in resmi arama MCP'si: web, haber, gorsel, video arama (ucretsiz API katmani var).":"Brave's official search MCP: web, news, image and video search (free API tier available).",
+  "MongoDB resmi MCP'si: veritabani sorgulama, koleksiyon yonetimi, Atlas destegi.":"MongoDB's official MCP: query databases, manage collections, Atlas support.",
+  "PostgreSQL sorgulama, sema inceleme, indeks onerisi ve saglik analizi. (Eski resmi referans server arsivlendi ve SQL injection acigi tasiyor; bu bakimli muadil onun yerini alir.)":"PostgreSQL queries, schema inspection, index advice and health analysis. (The old official reference server is archived and has an SQL injection flaw; this maintained alternative replaces it.)",
+  "Konteyner, imaj, volume ve compose yonetimi (yerel Docker'i kullanir).":"Manage containers, images, volumes and Compose (uses your local Docker).",
+  "Obsidian kasanizda not okuma/yazma/arama (Local REST API eklentisi gerekir).":"Read, write and search notes in your Obsidian vault (requires the Local REST API plugin).",
+  "Notion calisma alaninizda sayfa/veritabani arama, okuma, olusturma ve guncelleme. Notion'in resmi MCP sunucusu (entegrasyon token'i ile).":"Search, read, create and update pages and databases in your Notion workspace. Notion's official MCP server (with an integration token).",
+  "Karmasik problemleri adim adim dusunme araci. Resmi referans server.":"A tool for thinking through complex problems step by step. Official reference server.",
+  "Saat dilimi donusumleri ve guncel zaman.":"Time zone conversions and the current time.",
+  "Hugging Face Hub'da model, veri kumesi ve Space arama/inceleme + topluluk araclari. Hugging Face'in resmi uzak MCP sunucusu; kurulum gerektirmez.":"Search and inspect models, datasets and Spaces on the Hugging Face Hub, plus community tools. Hugging Face's official remote MCP server; nothing to install.",
+  "Desktop Commander (terminal + dosya + office)":"Desktop Commander (terminal + files + office)",
+  "LibreOffice Belgeleri (Writer + Calc + Impress)":"LibreOffice Documents (Writer + Calc + Impress)",
+  "Outlook (yerel masaustu)":"Outlook (local desktop)",
+  "GitHub (resmi, uzak)":"GitHub (official, remote)",
+  "GitLab (resmi uzak MCP)":"GitLab (official remote MCP)",
+  "Windows-MCP (UI Automation + bilgisayar kontrolu)":"Windows-MCP (UI Automation + computer control)",
+  "Bilgisayar Kontrol + OCR":"Computer Control + OCR",
+  "Microsoft Word (resmi Work IQ)":"Microsoft Word (official Work IQ)",
+  "PowerPoint Belgeleri":"PowerPoint Documents",
+  "Erisilebilecek Dizin":"Accessible Folder",
+  "MCP'nin okuyup yazabilecegi klasor.":"The folder the MCP may read and write.",
+  "LibreOffice soffice Yolu":"LibreOffice soffice Path",
+  "Otomatik bulunamazsa soffice calistirilabilir dosyasinin tam yolu.":"Full path of the soffice executable if it is not found automatically.",
+  "LibreOffice (soffice) bulunamadi; tam belge donusumu icin kurun.":"LibreOffice (soffice) was not found; install it for full document conversion.",
+  "Klasik Outlook (OUTLOOK.EXE) kurulu ve acik olmali.":"Classic Outlook (OUTLOOK.EXE) must be installed and open.",
+  "Entra ID'de kayitli uygulama kimligi (Graph izinli).":"ID of an app registered in Entra ID (with Graph permissions).",
+  "Chrome veya Edge kurulu olmali.":"Chrome or Edge must be installed.",
+  "Playwright Chromium tarayicisini kur":"Install the Playwright Chromium browser",
+  "\"Bearer ghp_...\" bicininde Personal Access Token.":"Personal Access Token in the form \"Bearer ghp_...\".",
+  "GitLab.com icin varsayilani kullanin. Self-Managed icin kendi HTTPS adresinizin sonuna /api/v4/mcp ekleyin.":"Use the default for GitLab.com. For Self-Managed, append /api/v4/mcp to your own HTTPS address.",
+  "kubectl bulunamadi; Kubernetes erisimi icin kurun.":"kubectl was not found; install it for Kubernetes access.",
+  "Kubeconfig Yolu":"Kubeconfig Path",
+  "Varsayilan disinda bir kubeconfig kullaniyorsaniz tam yolu.":"Full path, if you use a kubeconfig other than the default.",
+  "Sunucular":"Servers",
+  "Satir basina BIR sunucu: name=AD,host=IP,port=22,user=KULLANICI,password=PAROLA. Parola yerine anahtar dosyasi icin password yerine privateKey=C:/yol/id_rsa yazin. 'name' AI'in sunucuyu sectigi addir.":"ONE server per line: name=NAME,host=IP,port=22,user=USER,password=PASSWORD. To use a key file, write privateKey=C:/path/id_rsa instead of password. The AI selects the server by 'name'.",
+  "Kullanici":"User",
+  "API Token / Parola":"API Token / Password",
+  "Jira Server/Data Center kullanici profilinden uretilen PAT.":"PAT created in your Jira Server/Data Center user profile.",
+  "Confluence kullanilacaksa URL ile birlikte doldurun.":"Fill in together with the URL if you use Confluence.",
+  "firecrawl.dev'den ucretsiz alinir.":"Free from firecrawl.dev.",
+  "dashboard.exa.ai'den ucretsiz alinir.":"Free from dashboard.exa.ai.",
+  "app.tavily.com'dan ucretsiz alinir.":"Free from app.tavily.com.",
+  "api-dashboard.search.brave.com'dan ucretsiz alinir.":"Free from api-dashboard.search.brave.com.",
+  "Veritabani Dosyasi":"Database File",
+  "TENANT_ID bolumunu Microsoft Entra tenant kimliginizle degistirin.":"Replace TENANT_ID with your Microsoft Entra tenant ID.",
+  "Baglanti Adresi":"Connection String",
+  "PostgreSQL baglanti URL'i. Varsayilan kisitli (salt-okunur) erisim modudur; yazma icin Gelismis'ten --access-mode=unrestricted verin.":"PostgreSQL connection URL. The default is restricted (read-only) access; to allow writes, pass --access-mode=unrestricted under Advanced.",
+  "Obsidian > Local REST API eklentisi ayarlarindan.":"From Obsidian > Local REST API plugin settings.",
+  "notion.so > Settings > Connections > entegrasyonlar'dan olusturup ilgili sayfalari entegrasyona baglayin.":"Create it under notion.so > Settings > Connections > integrations and connect the pages you need to the integration.",
+  "huggingface.co > Settings > Access Tokens'tan olusturun; \"Bearer hf_...\" biciminde girin.":"Create it under huggingface.co > Settings > Access Tokens; enter it as \"Bearer hf_...\".",
+  "Manuel Kur":"Install Manually",
+  "Gateway, VS Code kullanici mcp.json dosyasina HTTP sunucusu olarak eklenir; baglanti durumu otomatik tespit edilir.":"The gateway is added to the VS Code user mcp.json as an HTTP server; the connection status is detected automatically.",
+  "MANUEL":"MANUAL",
+  "Yerel Gateway URL'sini kopyala":"Copy the local gateway URL",
+  "Public Gateway URL'sini kopyala":"Copy the public gateway URL",
+});
+Object.assign(EN, {
+  "Genişlet":"Extend",
+  "Kurulacak":"Will install",
+  "Kuruldu / Kontrol edildi":"Installed / Checked",
+  "Önce Runtime ve Ayarlar'dan kurun.":"Install it in Runtime & Settings first.",
+  "Tool listesi yeniden kontrol edildi ve MCP Gateway'e eklendi.":"The tool list was checked again and the MCP was added to the gateway.",
+  "Tamamlanan":"Completed",
+  "Bir MCP kurdum":"I installed an MCP",
+  "Kurulumu bitirin":"Finish setup",
+  "Manuel MCP Ekle":"Add MCP Manually",
+  "Kendi MCP komutunuzu veya URL'nizi ekleyin.":"Add your own MCP command or URL.",
+  "AI Tool Katalog Senkronu":"AI Tool Catalog Sync",
+  "Power-Boost sonrası gateway değişikliği bağlı istemcilere anında bildirir. ChatGPT yayınlanmış uygulamalarında ayrıca Actions > Refresh gerekebilir.":"After a Power-Boost change the gateway notifies connected clients immediately. Published ChatGPT apps may also need Actions > Refresh.",
+  "cloudflared İndir":"Download cloudflared",
+  "ngrok İndir":"Download ngrok",
+  "ornek-mcp__tool-adi":"example-mcp__tool-name",
+});
+Object.assign(EN_FRAG, {
+  "gateway aracı · limitli AI'lar için arama/dispatch dahil":"gateway tools \u00b7 search/dispatch included for limited AIs",
+  "⚠ Bu MCP için gerekli runtime eksik (":"\u26a0 A runtime this MCP needs is missing (",
+  "Tam format destegi, disari aktarma ve donusum icin LibreOffice kurulu olmali":"LibreOffice must be installed for full format support, export and conversion",
+  "Erken surum; kritik belgelerde yedekli kullanin":"Early version; back up critical documents",
+  "Klasik Outlook (OUTLOOK.EXE) kurulu ve ACIK olmali":"Classic Outlook (OUTLOOK.EXE) must be installed and OPEN",
+  "Ilk erisimde Outlook'un izin penceresini onaylayin":"Approve Outlook's permission dialog on first access",
+  "GitLab Premium veya Ultimate":"GitLab Premium or Ultimate",
+  "GitLab MCP Beta ozelligi etkin olmali":"The GitLab MCP Beta feature must be enabled",
+  "Ilk baglantida tarayicida OAuth onayi":"OAuth approval in the browser on first connection",
+  "Docker Desktop kurulu ve calisir durumda olmali":"Docker Desktop must be installed and running",
+  "Atlassian Cloud sitesi":"Atlassian Cloud site",
+  "Ingilizce Windows arayuzu onerilir":"English Windows display language recommended",
+  "Onizleme surumu":"Preview version",
+  "Microsoft 365 Copilot lisansi":"Microsoft 365 Copilot license",
+  "Agent 365 yonetici onayi ve Word MCP izni":"Agent 365 admin approval and Word MCP permission",
+  "Ilk baglantida Microsoft OAuth girisi":"Microsoft OAuth sign-in on first connection",
+});
 const EN_NORM = {};
 for (const _k in EN) EN_NORM[_k.replace(/\s+/g, " ")] = EN[_k];
 /* Parca anahtarlarini UZUNDAN KISAYA sirala: bir parca digerinin alt-dizesiyse
@@ -2934,7 +3059,7 @@ function installFlow(i) {
   const re = !!x.installed;
   const missing = missingForRecipe(x);
   drawer(true, `
-  <h1 style="font-size:17px">${re ? "Yeniden Kurulum" : "Kurulum"}: ${esc(x.name)}</h1>
+  <h1 style="font-size:17px">${t(re ? "Yeniden Kurulum" : "Kurulum")}: ${esc(x.name)}</h1>
   <div class="wizard-steps">
     <div class="wizard-step"><b>1. MCP'yi İncele</b><span>${esc(x.name)}</span></div>
     <div class="wizard-step"><b>2. Gereksinimleri Kontrol Et</b><span>${missing.length ? t("Eksik: {items}", {items: esc(missing.join(", "))}) : "Bu sistemde çalışır"}</span></div>
@@ -2961,8 +3086,7 @@ function installFlow(i) {
     <input id="inst_args" style="width:100%"
       placeholder='Tırnak desteklenir: --path "C:\Program Files\..."'></details>
   ${missing.length ? `<div class="muted" style="color:var(--warn);margin-top:10px">
-    ⚠ Bu MCP için gerekli runtime eksik (${esc(missing.join(", "))}). Kurulum,
-    bu runtime Runtime ve Ayarlar'dan kurulmadan başlatılamaz.</div>` : ""}
+    ⚠ Bu MCP için gerekli runtime eksik: ${esc(missing.join(", "))}<br>Önce Runtime ve Ayarlar'dan kurun.</div>` : ""}
   <div style="margin-top:14px" class="row2">
     ${missing.length
       ? `<button class="p" onclick="drawer(false);go('settings')">${ico("terminal")} Runtime ve Ayarları Aç</button>`
@@ -4664,7 +4788,7 @@ function connectFlow(client, name) {
   const local = window._localGateway || "http://localhost:8787/mcp";
   const meta = (window._clientPreview || {})[client] || {};
   drawer(true, `
-  <h1 style="font-size:17px">Gateway'i Ekle: ${esc(name)}</h1>
+  <h1 style="font-size:17px">${t("Gateway'i Ekle")}: ${esc(name)}</h1>
   <div class="sub">Hangi adres yazılsın?</div>
   <div class="card">
     <h3>Config Önizleme</h3>

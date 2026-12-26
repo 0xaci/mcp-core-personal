@@ -6,6 +6,7 @@
       "id": "filesystem-resmi",
       "name": "Filesystem (resmi)",
       "description": "Dosya okuma/yazma/arama. Resmi referans server; erisim verdiginiz klasorlerle sinirlanir.",
+      "description_en": "Read, write and search files. Official reference server, limited to the folders you allow.",
       "version": "2025.0.0",
       "trust": "verified",
       "categories": [
@@ -31,6 +32,7 @@
       "id": "desktop-commander",
       "name": "Desktop Commander (terminal + dosya + office)",
       "description": "Terminal komutlari calistirma, surec yonetimi ve dosya islemleri; PDF/DOCX/XLSX okuma-duzenleme. Arsivlenmis Windows CLI ve Newman araclarinin yerine bakimli ve genis kapsamli secenek.",
+      "description_en": "Run terminal commands, manage processes and work with files; read and edit PDF, DOCX and XLSX. A maintained replacement for the archived Windows CLI and Newman tools.",
       "version": "0.2.47",
       "trust": "community",
       "categories": [
@@ -47,6 +49,7 @@
       "id": "fetch-resmi",
       "name": "Fetch (resmi)",
       "description": "Web sayfasi indirme ve LLM icin markdown'a cevirme. Resmi referans server.",
+      "description_en": "Downloads web pages and converts them to Markdown for the model. Official reference server.",
       "version": "2025.0.0",
       "trust": "verified",
       "categories": [
@@ -61,6 +64,7 @@
       "id": "memory-resmi",
       "name": "Memory (resmi)",
       "description": "Bilgi grafigi tabanli kalici hafiza. Resmi referans server.",
+      "description_en": "Persistent memory based on a knowledge graph. Official reference server.",
       "version": "2025.0.0",
       "trust": "verified",
       "categories": [
@@ -75,6 +79,7 @@
       "id": "basic-memory",
       "name": "Basic Memory",
       "description": "Markdown dosyalarinda yerel, insan-okur kalici hafiza/not sistemi.",
+      "description_en": "Local, human-readable persistent memory and notes stored in Markdown files.",
       "version": "0.13.0",
       "trust": "community",
       "categories": [
@@ -93,6 +98,7 @@
       "id": "markitdown",
       "name": "MarkItDown (Microsoft)",
       "description": "Word, Excel, PowerPoint, PDF ve daha fazlasini markdown'a cevirir. Microsoft resmi paketi.",
+      "description_en": "Converts Word, Excel, PowerPoint, PDF and more to Markdown. Official Microsoft package.",
       "version": "0.1.0",
       "trust": "verified",
       "categories": [
@@ -108,6 +114,7 @@
       "id": "libreoffice-suite",
       "name": "LibreOffice Belgeleri (Writer + Calc + Impress)",
       "description": "DOCX/ODT, XLSX/ODS ve PPTX/ODP belgelerini tek MCP ile okur, olusturur ve duzenler. Hedefli metin, hucre/formul, slayt, disari aktarma ve Office/OpenDocument format donusumu sunar.",
+      "description_en": "Reads, creates and edits DOCX/ODT, XLSX/ODS and PPTX/ODP documents with one MCP. Offers targeted text, cell and formula, slide, export and Office/OpenDocument conversion tools.",
       "version": "0.1.2",
       "trust": "community",
       "categories": [
@@ -155,6 +162,7 @@
       "id": "outlook-yerel",
       "name": "Outlook (yerel masaustu)",
       "description": "Bilgisayarda KURULU Outlook'a baglanir (COM; bulut/OAuth yok): mail listeleme, tam govde okuma, gonderme, yanit, arama, klasor tasima, ekler + takvim ve gorevler (29 arac).",
+      "description_en": "Connects to the Outlook INSTALLED on this PC (COM; no cloud or OAuth): list, read, send, reply to, search and move mail, attachments, plus calendar and tasks (29 tools).",
       "version": "0.3.0",
       "trust": "community",
       "categories": [
@@ -198,6 +206,7 @@
       "id": "outlook-graph",
       "name": "Outlook (Microsoft 365)",
       "description": "Outlook e-posta/takvim erisimi (Microsoft Graph, cihaz girisiyle). Yerel Outlook icin 'Outlook (yerel masaustu)' girdisini tercih edin.",
+      "description_en": "Outlook mail and calendar access (Microsoft Graph, device sign-in). For Outlook installed on this PC, prefer the 'Outlook (local desktop)' entry.",
       "version": "1.0.0",
       "trust": "community",
       "categories": [
@@ -222,6 +231,7 @@
       "id": "chrome-devtools",
       "name": "Chrome DevTools (Google resmi)",
       "description": "Chrome'u baslatip kontrol etme, sayfa inceleme, performans/ag analizi, ekran goruntusu.",
+      "description_en": "Starts and controls Chrome: page inspection, performance and network analysis, screenshots.",
       "version": "0.4.0",
       "trust": "verified",
       "categories": [
@@ -257,6 +267,7 @@
       "id": "playwright",
       "name": "Playwright (Microsoft resmi)",
       "description": "Tarayici otomasyonu: sayfa gezinme, form doldurma, test ve kazima.",
+      "description_en": "Browser automation: navigate pages, fill in forms, test and scrape.",
       "version": "0.0.40",
       "trust": "verified",
       "categories": [
@@ -291,6 +302,7 @@
       "id": "postman",
       "name": "Postman (resmi)",
       "description": "Postman koleksiyonlari, ortamlar ve API testleri (Postman API anahtariyla).",
+      "description_en": "Postman collections, environments and API tests (with a Postman API key).",
       "version": "2.9.1",
       "trust": "verified",
       "categories": [
@@ -315,6 +327,7 @@
       "id": "git-resmi",
       "name": "Git (resmi)",
       "description": "Yerel git depolari: status, diff, commit, log, branch islemleri.",
+      "description_en": "Local Git repositories: status, diff, commit, log and branch operations.",
       "version": "2025.0.0",
       "trust": "verified",
       "categories": [
@@ -329,6 +342,7 @@
       "id": "github-resmi",
       "name": "GitHub (resmi, uzak)",
       "description": "Repo, issue, PR, actions yonetimi. GitHub'in resmi uzak MCP'si; kurulum gerektirmez.",
+      "description_en": "Manage repositories, issues, pull requests and actions. GitHub's official remote MCP; nothing to install.",
       "version": "1.0.0",
       "trust": "verified",
       "categories": [
@@ -355,6 +369,7 @@
       "id": "gitlab",
       "name": "GitLab (resmi uzak MCP)",
       "description": "GitLab projeleri, merge request, issue ve pipeline yonetimi. GitLab'in resmi uzak MCP sunucusuna OAuth ile baglanir; GitLab.com ve Self-Managed desteklidir.",
+      "description_en": "Manage GitLab projects, merge requests, issues and pipelines. Connects to GitLab's official remote MCP server with OAuth; supports GitLab.com and Self-Managed.",
       "version": "1.0.0",
       "trust": "verified",
       "categories": [
@@ -386,6 +401,7 @@
       "id": "kubernetes",
       "name": "Kubernetes",
       "description": "kubectl tabanli kume yonetimi: pod, deployment, log, apply. Mevcut kubeconfig'i kullanir.",
+      "description_en": "kubectl-based cluster management: pods, deployments, logs, apply. Uses your existing kubeconfig.",
       "version": "2.9.0",
       "trust": "community",
       "categories": [
@@ -429,6 +445,7 @@
       "id": "ssh",
       "name": "SSH",
       "description": "Uzak sunucularda SSH ile komut calistirma. Tek kurulumda birden cok sunucu tanimlanabilir; AI araclari sunucuyu adiyla secer.",
+      "description_en": "Runs commands on remote servers over SSH. One installation can hold several servers; the AI picks a server by name.",
       "version": "1.0.0",
       "trust": "community",
       "categories": [
@@ -455,6 +472,7 @@
       "id": "azure",
       "name": "Azure (Microsoft resmi)",
       "description": "Azure kaynaklari: storage, cosmos, app config ve daha fazlasi (az login oturumunu kullanir).",
+      "description_en": "Azure resources: storage, Cosmos DB, App Configuration and more (uses your az login session).",
       "version": "2.0.3",
       "trust": "verified",
       "categories": [
@@ -474,6 +492,7 @@
       "id": "elasticsearch",
       "name": "Elasticsearch (Elastic resmi)",
       "description": "Elasticsearch indekslerinde arama, sorgu ve inceleme. Kullanimdan kaldirilan npm paketi yerine Elastic'in resmi Docker imajini kullanir.",
+      "description_en": "Search, query and inspect Elasticsearch indices. Uses Elastic's official Docker image instead of the deprecated npm package.",
       "version": "0.4.6",
       "trust": "verified",
       "categories": [
@@ -516,6 +535,7 @@
       "id": "jenkins",
       "name": "Jenkins",
       "description": "Jenkins job/build yonetimi: tetikleme, durum, loglar.",
+      "description_en": "Manage Jenkins jobs and builds: trigger, status, logs.",
       "version": "0.1.0",
       "trust": "community",
       "categories": [
@@ -555,6 +575,7 @@
       "id": "jira-atlassian",
       "name": "Jira & Confluence Cloud (Atlassian resmi)",
       "description": "Jira, Confluence ve Compass verilerine Atlassian'in resmi Rovo MCP sunucusu uzerinden OAuth ile erisir.",
+      "description_en": "Accesses Jira, Confluence and Compass data with OAuth through Atlassian's official Rovo MCP server.",
       "version": "1.0.0",
       "trust": "verified",
       "categories": [
@@ -576,6 +597,7 @@
       "id": "jira-atlassian-server",
       "name": "Jira & Confluence Server/Data Center",
       "description": "Jira ve Confluence Server/Data Center kurulumlari icin topluluk sunucusu. Atlassian Cloud kullaniyorsaniz resmi Rovo MCP kaydini tercih edin.",
+      "description_en": "Community server for Jira and Confluence Server/Data Center installations. On Atlassian Cloud, prefer the official Rovo MCP entry.",
       "version": "0.21.1",
       "trust": "community",
       "categories": [
@@ -622,6 +644,7 @@
       "id": "firecrawl",
       "name": "Firecrawl (resmi)",
       "description": "Web kazima ve tarama: JS render, derin tarama, yapilandirilmis veri cikarimi (ucretsiz katmani var).",
+      "description_en": "Web scraping and crawling: JavaScript rendering, deep crawls, structured data extraction (free tier available).",
       "version": "1.7.0",
       "trust": "verified",
       "categories": [
@@ -646,6 +669,7 @@
       "id": "exa",
       "name": "Exa Search (resmi)",
       "description": "AI odakli web arama ve arastirma (ucretsiz katmani var).",
+      "description_en": "AI-focused web search and research (free tier available).",
       "version": "2.0.0",
       "trust": "verified",
       "categories": [
@@ -671,6 +695,7 @@
       "id": "tavily",
       "name": "Tavily Search (resmi)",
       "description": "Gercek zamanli web arama, icerik cikarma ve tarama. Tavily'nin resmi uretim-hazir MCP sunucusu; ucretsiz katman var.",
+      "description_en": "Real-time web search, content extraction and crawling. Tavily's official production MCP server; free tier available.",
       "version": "0.2.20",
       "trust": "verified",
       "categories": [
@@ -696,6 +721,7 @@
       "id": "duckduckgo",
       "name": "DuckDuckGo Arama (anahtarsiz)",
       "description": "API anahtari gerektirmeyen ucretsiz web arama + sayfa icerigi alma.",
+      "description_en": "Free web search and page content without an API key.",
       "version": "0.1.0",
       "trust": "community",
       "categories": [
@@ -711,6 +737,7 @@
       "id": "sqlite",
       "name": "SQLite",
       "description": "SQLite veritabaninda sorgu, sema inceleme ve CRUD. (Eski resmi referans server arsivlendi ve yamasiz SQL injection acigi tasiyor; bu bakimli muadil onun yerini alir.)",
+      "description_en": "Query, inspect the schema of and edit SQLite databases. (The old official reference server is archived and has an unpatched SQL injection flaw; this maintained alternative replaces it.)",
       "version": "1.0.0",
       "trust": "community",
       "categories": [
@@ -735,6 +762,7 @@
       "id": "windows-control",
       "name": "Windows-MCP (UI Automation + bilgisayar kontrolu)",
       "description": "Windows uygulamalarini erisilebilirlik agaci ve yerel UI Automation ile hizli ve isabetli kontrol eder; pencere, uygulama, fare, klavye, ekran durumu, dosya ve PowerShell araclari sunar. Piksel/OCR tabanli araclara gore birincil secenektir.",
+      "description_en": "Controls Windows apps quickly and accurately through the accessibility tree and native UI Automation; offers window, app, mouse, keyboard, screen state, file and PowerShell tools. The first choice over pixel/OCR-based tools.",
       "version": "0.8.2",
       "trust": "community",
       "categories": [
@@ -770,6 +798,7 @@
       "id": "computer-control-ocr",
       "name": "Bilgisayar Kontrol + OCR",
       "description": "Windows-MCP'nin erisilebilirlik agacinda goremedigi ozel cizimli veya GPU tabanli arayuzler icin gorsel/OCR geri-donus secenegi. Fare, klavye, ekran goruntusu ve metin tespitini birlikte sunar.",
+      "description_en": "Visual/OCR fallback for custom-drawn or GPU-based interfaces that Windows-MCP cannot see in the accessibility tree. Combines mouse, keyboard, screenshots and text detection.",
       "version": "0.3.13",
       "trust": "community",
       "categories": [
@@ -785,6 +814,7 @@
       "id": "teams",
       "name": "Microsoft Teams",
       "description": "Teams mesajlasma, kanal/sohbet okuma-yazma, arama ve kullanici yonetimi (Microsoft Graph). Ilk kullanimda 'authenticate' tool'u ile cihaz girisi yapilir.",
+      "description_en": "Teams messaging, reading and writing channels and chats, search and user management (Microsoft Graph). On first use, sign in on a device with the 'authenticate' tool.",
       "version": "1.0.0",
       "trust": "community",
       "categories": [
@@ -800,6 +830,7 @@
       "id": "word-microsoft-resmi",
       "name": "Microsoft Word (resmi Work IQ)",
       "description": "Microsoft'un resmi uzak Word MCP sunucusu. OneDrive'daki Word belgelerini okur ve anlar, yeni belge olusturur, yorum ekler ve yorumlara yanit verir.",
+      "description_en": "Microsoft's official remote Word MCP server. Reads and understands Word documents in OneDrive, creates documents, adds comments and replies to them.",
       "version": "1.0.0-preview",
       "trust": "verified",
       "categories": [
@@ -830,6 +861,7 @@
       "id": "powerpoint",
       "name": "PowerPoint Belgeleri",
       "description": "pptx olusturma, okuma ve duzenleme: slayt, metin, tablo, gorsel, sablon destegi (PowerPoint kurulumu gerekmez).",
+      "description_en": "Create, read and edit pptx files: slides, text, tables, images and templates (PowerPoint not required).",
       "version": "1.0.0",
       "trust": "community",
       "categories": [
@@ -844,6 +876,7 @@
       "id": "context7",
       "name": "Context7 (Upstash resmi)",
       "description": "Kod yazarken kutuphanelerin GUNCEL dokumantasyonunu ve dogru API kullanimini getirir. Gelistiriciler icin en populer MCP'lerden; anahtarsiz calisir.",
+      "description_en": "Brings UP-TO-DATE library documentation and correct API usage while you write code. One of the most popular MCPs for developers; works without a key.",
       "version": "1.0.0",
       "trust": "verified",
       "categories": [
@@ -859,6 +892,7 @@
       "id": "brave-search",
       "name": "Brave Search (resmi)",
       "description": "Brave'in resmi arama MCP'si: web, haber, gorsel, video arama (ucretsiz API katmani var).",
+      "description_en": "Brave's official search MCP: web, news, image and video search (free API tier available).",
       "version": "2.0.0",
       "trust": "verified",
       "categories": [
@@ -884,6 +918,7 @@
       "id": "mongodb",
       "name": "MongoDB (resmi)",
       "description": "MongoDB resmi MCP'si: veritabani sorgulama, koleksiyon yonetimi, Atlas destegi.",
+      "description_en": "MongoDB's official MCP: query databases, manage collections, Atlas support.",
       "version": "1.0.0",
       "trust": "verified",
       "categories": [
@@ -908,6 +943,7 @@
       "id": "postgres",
       "name": "PostgreSQL (Postgres MCP Pro)",
       "description": "PostgreSQL sorgulama, sema inceleme, indeks onerisi ve saglik analizi. (Eski resmi referans server arsivlendi ve SQL injection acigi tasiyor; bu bakimli muadil onun yerini alir.)",
+      "description_en": "PostgreSQL queries, schema inspection, index advice and health analysis. (The old official reference server is archived and has an SQL injection flaw; this maintained alternative replaces it.)",
       "version": "0.3.0",
       "trust": "community",
       "categories": [
@@ -937,6 +973,7 @@
       "id": "docker",
       "name": "Docker",
       "description": "Konteyner, imaj, volume ve compose yonetimi (yerel Docker'i kullanir).",
+      "description_en": "Manage containers, images, volumes and Compose (uses your local Docker).",
       "version": "0.2.0",
       "trust": "community",
       "categories": [
@@ -951,6 +988,7 @@
       "id": "obsidian",
       "name": "Obsidian",
       "description": "Obsidian kasanizda not okuma/yazma/arama (Local REST API eklentisi gerekir).",
+      "description_en": "Read, write and search notes in your Obsidian vault (requires the Local REST API plugin).",
       "version": "0.2.0",
       "trust": "community",
       "categories": [
@@ -983,6 +1021,7 @@
       "id": "notion",
       "name": "Notion (resmi)",
       "description": "Notion calisma alaninizda sayfa/veritabani arama, okuma, olusturma ve guncelleme. Notion'in resmi MCP sunucusu (entegrasyon token'i ile).",
+      "description_en": "Search, read, create and update pages and databases in your Notion workspace. Notion's official MCP server (with an integration token).",
       "version": "2.2.1",
       "trust": "verified",
       "categories": [
@@ -1009,6 +1048,7 @@
       "id": "sequential-thinking",
       "name": "Sequential Thinking (resmi)",
       "description": "Karmasik problemleri adim adim dusunme araci. Resmi referans server.",
+      "description_en": "A tool for thinking through complex problems step by step. Official reference server.",
       "version": "2025.0.0",
       "trust": "verified",
       "categories": [
@@ -1023,6 +1063,7 @@
       "id": "time-resmi",
       "name": "Time (resmi)",
       "description": "Saat dilimi donusumleri ve guncel zaman.",
+      "description_en": "Time zone conversions and the current time.",
       "version": "2025.0.0",
       "trust": "verified",
       "categories": [
@@ -1037,6 +1078,7 @@
       "id": "huggingface",
       "name": "Hugging Face (resmi)",
       "description": "Hugging Face Hub'da model, veri kumesi ve Space arama/inceleme + topluluk araclari. Hugging Face'in resmi uzak MCP sunucusu; kurulum gerektirmez.",
+      "description_en": "Search and inspect models, datasets and Spaces on the Hugging Face Hub, plus community tools. Hugging Face's official remote MCP server; nothing to install.",
       "version": "1.0.0",
       "trust": "verified",
       "categories": [

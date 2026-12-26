@@ -7,7 +7,7 @@ from __future__ import annotations
 # okur; araya tip annotation'i (or. `: Final[str]`) eklenirse build "Surum
 # bulunamadi" hatasi verir. Format degistirilecekse build_exe.ps1 da guncellenmeli.
 APP_NAME = "MCP Core Personal"
-APP_VERSION = "2.1.1"
+APP_VERSION = "2.1.2"
 APP_ID = "mcp-core-personal"
 WINDOWS_EXE_NAME = "MCP-CORE-Personal.exe"
 WINDOWS_MUTEX_NAME = "MCPCorePersonal"

@@ -850,6 +850,7 @@ def _catalog_search(url: str, query: str, limit: int,
     out = []
     for e in data.get("entries", []):
         if q and q not in (e.get("name", "") + e.get("description", "")
+                           + e.get("description_en", "")
                            + e.get("id", "")).lower():
             continue
         install = e.get("install") or {}

@@ -2,24 +2,38 @@
 
 [English](README.md) · [Web sitesi](https://mcpcorestudio.com/) · [İndir](https://github.com/0xaci/mcp-core-personal/releases/latest) · [Sürüm notları](CHANGELOG.md)
 
-Windows için açık kaynaklı, yerel çalışan MCP (Model Context Protocol) kontrol
-merkezi. MCP sunucularını bulun, kurun ve Claude, Cursor, VS Code, Codex gibi AI
-uygulamalarını hepsine tek bir gateway adresiyle bağlayın.
+**Windows'ta MCP sunucularını çalıştırmanın kolay yolu.** Sunucuyu bulun, Kur'a
+basın; Claude, Cursor, VS Code veya Codex'i tüm sunucularınıza tek bir yerel
+adresle bağlayın. JSON düzenlemek, terminal açmak veya hesap oluşturmak gerekmez.
 
-![Pano](web%20page/assets/img/screens/dashboard.png)
+![Bir MCP sunucusunun kurulması ve Claude Desktop'a bağlanması](docs/media/demo.gif)
+
+**[Windows için indir](https://github.com/0xaci/mcp-core-personal/releases/latest)**
+(ücretsiz, MIT lisanslı) · ya da [kaynaktan çalıştırın](#kaynaktan-çalıştırma)
+
+## Neden kullanmalı?
+
+| Onsuz | MCP-CORE ile |
+| --- | --- |
+| Her uygulama ve her sunucu için JSON veya TOML dosyası düzenlersiniz | Her uygulamaya tek kayıt eklenir: `http://localhost:8787/mcp` |
+| Node.js, Python ve uv'yi kendiniz kurarsınız | Uygulama bunları kendi klasörüne kurar ve günceller |
+| Sunucu hata verir, AI uygulaması pek bir şey söylemez | Loglar, canlı tool çağrıları, süreler ve hatalar tek yerdedir |
+| Güncelleme sunucuyu bozar | Başarısız güncelleme son çalışan sürüme döner |
+
+Windows'ta birden fazla AI uygulaması ya da ikiden, üçten fazla MCP sunucusu
+kullanıyorsanız işinize yarar. Tek uygulamada tek sunucu kullanıyorsanız ayar
+dosyasını elle düzenlemek daha basittir. macOS ve Linux desteklenmez.
 
 ## Özellikler
 
-- **Katalog ve manuel kurulum:** birden fazla kaynakta arama yapın ya da komut,
-  paket, Docker tarifi veya `server.json` adresini tarayıp kurmadan önce inceleyin.
-- **Tek gateway:** kurulu tüm sunucular `http://localhost:8787/mcp` adresinden sunulur.
+- **Katalog:** 42 önerilen sunucu; ayrıca resmi MCP Registry ve Smithery içinde arama.
+- **Manuel kurulum:** komut, paket, Docker tarifi veya `server.json` adresini
+  tarayın, kurmadan önce inceleyin.
 - **AI uygulaması bağlantıları:** istemci yapılandırmasını sizin için yazar,
   önce mevcut dosyayı yedekler.
-- **Yönetilen runtime'lar:** gerektiğinde Node.js, Python ve uv kurar, günceller.
-- **Tool hareketleri:** canlı tool çağrıları, süreler ve hatalar.
-- **Güvenli güncelleme:** başarısız MCP güncellemesi son çalışan sürüme döner.
+- **Tool hareketleri:** canlı tool çağrıları, süreler ve hatalar; CSV ve JSON olarak indirilebilir.
 - **Power-Boost:** desteklenen MCP sunucularına isteğe bağlı ek araçlar.
-- **Yerel veri:** hesap gerekmez; ayarlar, kimlik bilgileri ve geçmiş bilgisayarınızda kalır.
+- **Yerel veri:** ayarlar, kimlik bilgileri ve geçmiş bilgisayarınızda kalır.
 - **Türkçe ve İngilizce** arayüz.
 
 ## Kurulum
@@ -28,10 +42,6 @@ Windows 10/11 x64 gerekir. Kurulum dosyasını
 [GitHub Releases](https://github.com/0xaci/mcp-core-personal/releases/latest)
 sayfasından indirin. Dosya kod imzası taşımadığı için Windows uyarı gösterebilir;
 SHA-256 değerini sürüm notlarındakiyle karşılaştırın.
-
-Kurulum dosyası ve bu kaynak kod MIT lisanslıdır. Elinizdeki 2.1.1 kurulumu eski
-kullanıcı sözleşmesini gösteriyorsa proje açık kaynak olmadan önce derlenmiştir;
-güncel dosyayı indirin.
 
 ## Kaynaktan çalıştırma
 

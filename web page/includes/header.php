@@ -124,8 +124,8 @@ $toggle_href = $self . '?lang=' . $other;
     <meta property="og:title" content="<?= htmlspecialchars($full_title, ENT_QUOTES) ?>">
     <meta property="og:description" content="<?= htmlspecialchars($page_desc, ENT_QUOTES) ?>">
     <meta property="og:url" content="<?= htmlspecialchars($canon_self, ENT_QUOTES) ?>">
-    <meta property="og:image" content="<?= SITE_URL ?>/assets/img/og-mcp-core-personal-2.1.1.png">
-    <meta property="og:image:secure_url" content="<?= SITE_URL ?>/assets/img/og-mcp-core-personal-2.1.1.png">
+    <meta property="og:image" content="<?= SITE_URL ?>/assets/img/og-mcp-core-personal-2.1.2.png">
+    <meta property="og:image:secure_url" content="<?= SITE_URL ?>/assets/img/og-mcp-core-personal-2.1.2.png">
     <meta property="og:image:alt" content="<?= et('og_image_alt') ?>">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
@@ -136,7 +136,7 @@ $toggle_href = $self . '?lang=' . $other;
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?= htmlspecialchars($full_title, ENT_QUOTES) ?>">
     <meta name="twitter:description" content="<?= htmlspecialchars($page_desc, ENT_QUOTES) ?>">
-    <meta name="twitter:image" content="<?= SITE_URL ?>/assets/img/og-mcp-core-personal-2.1.1.png">
+    <meta name="twitter:image" content="<?= SITE_URL ?>/assets/img/og-mcp-core-personal-2.1.2.png">
     <meta name="twitter:image:alt" content="<?= et('og_image_alt') ?>">
 
     <meta name="theme-color" content="#0b0f17">

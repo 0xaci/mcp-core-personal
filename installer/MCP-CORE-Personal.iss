@@ -1,7 +1,7 @@
 ; MCP-CORE Personal — Inno Setup kurulum betigi (gelismis + kalintisiz kaldirma)
 ;
 ; Derleme (proje kokunden, surum disaridan gecirilir):
-;   ISCC.exe installer\MCP-CORE-Personal.iss /DAppVersion=2.1.1
+;   ISCC.exe installer\MCP-CORE-Personal.iss /DAppVersion=2.1.2
 ; ya da: build_installer.bat  (EXE + sihirbaz gorselleri + setup uretir)
 ;
 ; Onkosul: Inno Setup 6.3+ (yalniz BUILD makinesinde; calisma-zamani
@@ -14,7 +14,7 @@
 ; Vazgec = kaldirma iptal.
 
 #ifndef AppVersion
-  #define AppVersion "2.1.1"
+  #define AppVersion "2.1.2"
 #endif
 #define AppName "MCP-CORE Personal"
 ; AppExe = .NET WebView2 launcher (kullanici bunu acar). Python backend bu

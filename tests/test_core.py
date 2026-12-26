@@ -72,7 +72,7 @@ def test_app_version_metadata_is_consistent():
 
     pyproject = tomllib.loads(Path("pyproject.toml").read_text(
         encoding="utf-8"))
-    assert APP_VERSION == "2.1.1"
+    assert APP_VERSION == "2.1.2"
     assert mcpcore.__version__ == APP_VERSION
     assert app_info()["version"] == APP_VERSION
     assert pyproject["project"]["version"] == APP_VERSION
