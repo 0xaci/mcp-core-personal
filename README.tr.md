@@ -2,6 +2,8 @@
 
 [English](README.md) · [Web sitesi](https://mcpcorestudio.com/) · [İndir](https://github.com/0xaci/mcp-core-personal/releases/latest) · [Sürüm notları](CHANGELOG.md)
 
+[![CI](https://github.com/0xaci/mcp-core-personal/actions/workflows/ci.yml/badge.svg)](https://github.com/0xaci/mcp-core-personal/actions/workflows/ci.yml)
+
 **Windows'ta MCP sunucularını çalıştırmanın kolay yolu.** Sunucuyu bulun, Kur'a
 basın; Claude, Cursor, VS Code veya Codex'i tüm sunucularınıza tek bir yerel
 adresle bağlayın. JSON düzenlemek, terminal açmak veya hesap oluşturmak gerekmez.

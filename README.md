@@ -2,6 +2,8 @@
 
 [Türkçe](README.tr.md) · [Website](https://mcpcorestudio.com/) · [Download](https://github.com/0xaci/mcp-core-personal/releases/latest) · [Changelog](CHANGELOG.md)
 
+[![CI](https://github.com/0xaci/mcp-core-personal/actions/workflows/ci.yml/badge.svg)](https://github.com/0xaci/mcp-core-personal/actions/workflows/ci.yml)
+
 **The easy way to run MCP servers on Windows.** Find a server, click Install,
 and connect Claude, Cursor, VS Code or Codex to all of your servers through one
 local URL. No JSON editing, no terminal, no account.
