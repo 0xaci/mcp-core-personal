@@ -1,0 +1,10 @@
+name: Bug or idea
+description: Anything else about the app
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: Describe the problem or idea
+      description: For a bug, add the steps and your app version. Remove API keys, tokens and personal paths first.
+    validations:
+      required: true

@@ -1,0 +1,25 @@
+name: MCP server does not install or run
+description: Report a server that fails in MCP-CORE Personal
+labels: [bug]
+body:
+  - type: input
+    id: server
+    attributes:
+      label: Server
+      description: Name in the catalog, or its package name or URL. Leave out private addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: What happened?
+      description: Paste the error message. Remove API keys, tokens and personal paths first.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MCP-CORE Personal and Windows version
+      placeholder: 2.1.2, Windows 11
+    validations:
+      required: true
